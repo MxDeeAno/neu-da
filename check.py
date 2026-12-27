@@ -95,7 +95,7 @@ def koppeln():
     w = telegram("getWebhookInfo", {})
     print(f"Webhook aktiv: {bool(w.get('url'))}, wartend: {w.get('pending_update_count')}")
     updates = telegram("getUpdates", {"timeout": 20, "offset": -10, "allowed_updates": ["message"]})
-    print(f"Token gehoert zum Bot: {telegram('getMe', {}).get('username')}, {len(updates)} Eingang")
+    print(f"{len(updates)} Eingang")
     chats = {u["message"]["chat"]["id"] for u in updates
              if u.get("message", {}).get("chat", {}).get("type") == "private"}
     for c in chats:
@@ -194,8 +194,10 @@ def main():
             sys.exit("TELEGRAM_TOKEN fehlt unter Settings > Secrets and variables > Actions")
         if not CHAT:
             return koppeln()
-        push({"titel": "Test, alles klappt", "art": "Probe", "kuenstler": ["Neu da"],
-              "cover": "", "spotify": "https://open.spotify.com"})
+        probe = max(gefunden.values(), key=lambda r: r["datum"], default=None)
+        if probe:
+            push({**probe, "art": f"{probe['art']}, Testnachricht"})
+            print("Testnachricht verschickt")
     if liste and len(fehler) == len(liste) or push_fehler:
         # Speichern passiert trotzdem, GitHub meldet den Fehler per Mail
         open(os.environ.get("FEHLER_DATEI", "/tmp/fehler"), "w").write("1")
