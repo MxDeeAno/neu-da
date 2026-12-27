@@ -1,1 +1,2082 @@
-{"stand": null, "releases": [], "bekannt": {}, "fehler": []}
+{
+ "stand": "2026-12-27T16:50+01:00",
+ "fehler": [],
+ "releases": [
+  {
+   "id": 1164862522,
+   "titel": "DON QUIJOTE",
+   "kuenstler": [
+    "Idolinjo"
+   ],
+   "kuenstler_ids": [
+    135652112
+   ],
+   "datum": "2026-12-18",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4604113f68abbad87c5aac6df47fbe03/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Idolinjo%20DON%20QUIJOTE"
+  },
+  {
+   "id": 1164396432,
+   "titel": "HER",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-12-18",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e3fdc35b5b325298c759d4b196aa6b2c/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20HER"
+  },
+  {
+   "id": 1167278472,
+   "titel": "4k",
+   "kuenstler": [
+    "Pepino"
+   ],
+   "kuenstler_ids": [
+    655664
+   ],
+   "datum": "2026-12-17",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/96643a728e45be6d5030a2f79cda3b05/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pepino%204k"
+  },
+  {
+   "id": 1167408262,
+   "titel": "Ohne dich",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-12-17",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a4af9ca4dafc40191e4ba68a26a5c1aa/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20Ohne%20dich"
+  },
+  {
+   "id": 1162050132,
+   "titel": "BLACK (Remix)",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-12-10",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ada03848a05f9748e489ce7706e14344/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20BLACK%20%28Remix%29"
+  },
+  {
+   "id": 1159101611,
+   "titel": "F20",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-12-04",
+   "art": "Album",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b7192b5ffeb5de60306feee75c00fb75/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20F20"
+  },
+  {
+   "id": 1162469442,
+   "titel": "GTA",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-12-03",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/96a0d2715172470011799f9bc1a2ed56/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20GTA"
+  },
+  {
+   "id": 1151598981,
+   "titel": "YUKON",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-11-26",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb8ead2c43ca47ef766e7fefd46ffd29/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20YUKON"
+  },
+  {
+   "id": 1150492241,
+   "titel": "DER ALTE GITARRIST",
+   "kuenstler": [
+    "Idolinjo"
+   ],
+   "kuenstler_ids": [
+    135652112
+   ],
+   "datum": "2026-11-20",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c44f1f9c8cddcc686377e2e2fad44535/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Idolinjo%20DER%20ALTE%20GITARRIST"
+  },
+  {
+   "id": 1148971461,
+   "titel": "profit",
+   "kuenstler": [
+    "Pepino"
+   ],
+   "kuenstler_ids": [
+    655664
+   ],
+   "datum": "2026-11-19",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0bb4ba1c54447a84a0e487ecef53c54/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pepino%20profit"
+  },
+  {
+   "id": 1149445011,
+   "titel": "Throw That Thang",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-11-19",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d4b124c1e2432e8ede60bf13cf45ddc4/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20Throw%20That%20Thang"
+  },
+  {
+   "id": 1142506861,
+   "titel": "NRC",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-11-13",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/343444543eb43bb375a3f768b5ed1153/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20NRC"
+  },
+  {
+   "id": 1130924381,
+   "titel": "grabstein",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-11-06",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a2900aed70fb1aa4732a619940a00f19/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20grabstein"
+  },
+  {
+   "id": 1142868471,
+   "titel": "MONEY (feat. Artie 5ive)",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-11-05",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f476ceacf6d8091ab887663965d9faa0/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20MONEY%20%28feat.%20Artie%205ive%29"
+  },
+  {
+   "id": 1142868501,
+   "titel": "LOCKED IN (feat. Nono La Grinta)",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-11-05",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f476ceacf6d8091ab887663965d9faa0/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20LOCKED%20IN%20%28feat.%20Nono%20La%20Grinta%29"
+  },
+  {
+   "id": 1142868641,
+   "titel": "ICONIC (feat. Sosa La M)",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-11-05",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f476ceacf6d8091ab887663965d9faa0/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20ICONIC%20%28feat.%20Sosa%20La%20M%29"
+  },
+  {
+   "id": 1151870351,
+   "titel": "LAMINE YAMAL (feat. La Pantera)",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-11-05",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f476ceacf6d8091ab887663965d9faa0/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20LAMINE%20YAMAL%20%28feat.%20La%20Pantera%29"
+  },
+  {
+   "id": 1136616881,
+   "titel": "Killer Bean",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-11-04",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cccfdbd047efd31976ae3adf47c7642e/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20Killer%20Bean"
+  },
+  {
+   "id": 1131581911,
+   "titel": "VIOLON",
+   "kuenstler": [
+    "Idolinjo"
+   ],
+   "kuenstler_ids": [
+    135652112
+   ],
+   "datum": "2026-10-30",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b1fdd91a216498837c2bde5c1f9101c/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Idolinjo%20VIOLON"
+  },
+  {
+   "id": 1125338262,
+   "titel": "ARL",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-10-30",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1428f08c7be79b661e4e6743beb55c6d/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20ARL"
+  },
+  {
+   "id": 1132054231,
+   "titel": "Mason",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-10-29",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cefcb3e40090cf1c2a695dcd20d70879/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20Mason"
+  },
+  {
+   "id": 1120084852,
+   "titel": "NUR DAMIT DU WEISST 3",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-10-16",
+   "art": "Album",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/961f2606324403ba17bd00f9f64aecb5/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20NUR%20DAMIT%20DU%20WEISST%203"
+  },
+  {
+   "id": 1121299022,
+   "titel": "SPICY MARGARITA",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-10-15",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b0eb0d40ee6d95172fcfd9183d2bb29/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20SPICY%20MARGARITA"
+  },
+  {
+   "id": 1121301392,
+   "titel": "OD OD",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-10-15",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b443bbd770c2331c7c3b0c304fc8fc66/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20OD%20OD"
+  },
+  {
+   "id": 1116266502,
+   "titel": "Holding on",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-10-14",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cdbb872d27ed11bf0c1de6fca1c86229/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20Holding%20on"
+  },
+  {
+   "id": 1116047272,
+   "titel": "Blue Talisman",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-10-09",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e207d5f664c128000879be1f7ab1024/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20Blue%20Talisman"
+  },
+  {
+   "id": 1113999892,
+   "titel": "///",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-10-09",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b802227e6b6eeadbe7616634f9a17d84/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20%2F%2F%2F"
+  },
+  {
+   "id": 1109767002,
+   "titel": "geldsport",
+   "kuenstler": [
+    "Pepino"
+   ],
+   "kuenstler_ids": [
+    655664
+   ],
+   "datum": "2026-10-01",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6dc010bfa6af1777c938acd6ffddb91d/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pepino%20geldsport"
+  },
+  {
+   "id": 1103110882,
+   "titel": "Love Me",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-09-18",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd9fc575449ed38f73c00b7a332425a9/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20Love%20Me"
+  },
+  {
+   "id": 1078654012,
+   "titel": "TTT",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-09-18",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22a97b5bbaf48b5c79b5474d719ac0c1/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20TTT"
+  },
+  {
+   "id": 1080559852,
+   "titel": "GOLDJUNGE",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-09-18",
+   "art": "Album",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f1e09594705f4b8ba1d327e2a542773/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20GOLDJUNGE"
+  },
+  {
+   "id": 1079559412,
+   "titel": "Power",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-09-17",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/baac11ad5a713ce7f11b06ad9892c7d8/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20Power"
+  },
+  {
+   "id": 1073500102,
+   "titel": "Gilles",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-09-11",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f16ca66f6917ef6c3ad2649b366fdb92/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20Gilles"
+  },
+  {
+   "id": 1075418182,
+   "titel": "Probleme",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-09-11",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f46f623dc40dae3782539ab3cc64122f/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Probleme"
+  },
+  {
+   "id": 1071387632,
+   "titel": "Ride 4 Me (Okay)",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-09-05",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a5e85128d23558468fd4aa6d3af847e/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20Ride%204%20Me%20%28Okay%29"
+  },
+  {
+   "id": 1071497562,
+   "titel": "Fine Girl",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-09-05",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a70938cdc34cb62bbde1143b4ce6bcfd/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20Fine%20Girl"
+  },
+  {
+   "id": 1140587391,
+   "titel": "LOCKED IN (EUROLUXE)",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-09-04",
+   "art": "Album",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f476ceacf6d8091ab887663965d9faa0/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20LOCKED%20IN%20%28EUROLUXE%29"
+  },
+  {
+   "id": 1041434792,
+   "titel": "LOCKED IN",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-09-04",
+   "art": "Album",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef3c2e08b905d28eef52d926cdca4f50/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20LOCKED%20IN"
+  },
+  {
+   "id": 1069377901,
+   "titel": "CLIENTELE (feat. Tunde)",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-09-03",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef3c2e08b905d28eef52d926cdca4f50/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20CLIENTELE%20%28feat.%20Tunde%29"
+  },
+  {
+   "id": 1069378061,
+   "titel": "OK (feat. Latto)",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-09-03",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef3c2e08b905d28eef52d926cdca4f50/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20OK%20%28feat.%20Latto%29"
+  },
+  {
+   "id": 1069425111,
+   "titel": "GASS (feat. Travis Scott)",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-09-03",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef3c2e08b905d28eef52d926cdca4f50/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20GASS%20%28feat.%20Travis%20Scott%29"
+  },
+  {
+   "id": 1065211571,
+   "titel": "64B",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-08-28",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2c53398c4c635c8ec452da16db8bda33/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%2064B"
+  },
+  {
+   "id": 1064114771,
+   "titel": "Pateks",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-08-28",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d076ba88594e71a0f768dd4d363c0e1b/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Pateks"
+  },
+  {
+   "id": 1062611241,
+   "titel": "Hentai",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-08-27",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a3dba6bcc7d9f68409198722d52ed282/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20Hentai"
+  },
+  {
+   "id": 1058649512,
+   "titel": "Drunk in Love",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-08-21",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e602084590d107447ad8c662ab90be1c/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Drunk%20in%20Love"
+  },
+  {
+   "id": 1057540612,
+   "titel": "Böse Jungs",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-08-20",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee3c931c6ea3099fa1f591190fd4f59c/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20B%C3%B6se%20Jungs"
+  },
+  {
+   "id": 1051166172,
+   "titel": "RAHEEM",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-08-14",
+   "art": "Album",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec12c0eb8d0dc5cb3fd44af3a3d4c250/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20RAHEEM"
+  },
+  {
+   "id": 1053093172,
+   "titel": "Chaba",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-08-14",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a78ae7bef25f842cbf67663cd9e32900/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Chaba"
+  },
+  {
+   "id": 1047960682,
+   "titel": "4AM",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-08-13",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7e1e00b0a36b1def60121d01b5b04b9a/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%204AM"
+  },
+  {
+   "id": 1043918132,
+   "titel": "Project X",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-08-02",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/62e814d45b77ed12c6f5540f7e6c6612/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Project%20X"
+  },
+  {
+   "id": 1043875022,
+   "titel": "PRINCE OF THE SCENE",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-08-01",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8bc6eff6399bbfd4705ab4a8e1716dea/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20PRINCE%20OF%20THE%20SCENE"
+  },
+  {
+   "id": 1039853552,
+   "titel": "ABC",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-07-31",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d67d4bbb853026b1c513e62dd3edaf31/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20ABC"
+  },
+  {
+   "id": 1029095312,
+   "titel": "PRINCE OF THE SCENE",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-07-30",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6db2fa06de175c7b7445acaad7e155b8/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20PRINCE%20OF%20THE%20SCENE"
+  },
+  {
+   "id": 1040637782,
+   "titel": "digits",
+   "kuenstler": [
+    "Pepino"
+   ],
+   "kuenstler_ids": [
+    655664
+   ],
+   "datum": "2026-07-30",
+   "art": "EP",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/42cc5c96dde8d82752fecc350fadced1/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pepino%20digits"
+  },
+  {
+   "id": 1036002992,
+   "titel": "2000 Mails",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-07-24",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9402691e992cb5c76632358036b36d68/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%202000%20Mails"
+  },
+  {
+   "id": 1034833772,
+   "titel": "Lounge Musik",
+   "kuenstler": [
+    "Pashanim"
+   ],
+   "kuenstler_ids": [
+    61343932
+   ],
+   "datum": "2026-07-23",
+   "art": "Album",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83600f5e36e92afdb9271a198194d886/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pashanim%20Lounge%20Musik"
+  },
+  {
+   "id": 1028692862,
+   "titel": "2012",
+   "kuenstler": [
+    "Idolinjo"
+   ],
+   "kuenstler_ids": [
+    135652112
+   ],
+   "datum": "2026-07-17",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3ed4739ad7a009e160ac268b7dfeeea3/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Idolinjo%202012"
+  },
+  {
+   "id": 1028693542,
+   "titel": "ZAHA HADID / BETTY BOO",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-07-17",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/86616c26dc990d07692bd1fecd2ab10c/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20ZAHA%20HADID%20%2F%20BETTY%20BOO"
+  },
+  {
+   "id": 1029345762,
+   "titel": "digits",
+   "kuenstler": [
+    "Pepino"
+   ],
+   "kuenstler_ids": [
+    655664
+   ],
+   "datum": "2026-07-16",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/588b6abc09ad582ad64719a7249a9e3e/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pepino%20digits"
+  },
+  {
+   "id": 1029209012,
+   "titel": "Augenblick",
+   "kuenstler": [
+    "Pashanim"
+   ],
+   "kuenstler_ids": [
+    61343932
+   ],
+   "datum": "2026-07-16",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/091bb608f06aa6270d571d7c6197ac36/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pashanim%20Augenblick"
+  },
+  {
+   "id": 1022260591,
+   "titel": "$$$",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-07-10",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e693a637b9892a24ffe9dd4066d969ca/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20%24%24%24"
+  },
+  {
+   "id": 1024696121,
+   "titel": "Toni M",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-07-10",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb7a53ec9d88f03cb8f22445487504aa/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Toni%20M"
+  },
+  {
+   "id": 1023254331,
+   "titel": "GT",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-07-09",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d860a8a6e3f6739984f53470d835bc2d/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20GT"
+  },
+  {
+   "id": 1023525861,
+   "titel": "Goldrichtig",
+   "kuenstler": [
+    "Pashanim"
+   ],
+   "kuenstler_ids": [
+    61343932
+   ],
+   "datum": "2026-07-09",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec852cc263bff54eddc82c3427587077/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pashanim%20Goldrichtig"
+  },
+  {
+   "id": 1019471791,
+   "titel": "Dirty Diana",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-07-03",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb65e0bf82ee96139fe534821e0f5540/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Dirty%20Diana"
+  },
+  {
+   "id": 1013940201,
+   "titel": "HOT GYAL SUMMER",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-06-28",
+   "art": "EP",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c68cb7745cb0b5b6e4dc6f176d759031/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20HOT%20GYAL%20SUMMER"
+  },
+  {
+   "id": 996507841,
+   "titel": "KILLIN EM",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-06-26",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f0edf52321a0c36c2f9bdcbadd84581/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20KILLIN%20EM"
+  },
+  {
+   "id": 1012192701,
+   "titel": "EVIAN",
+   "kuenstler": [
+    "Idolinjo"
+   ],
+   "kuenstler_ids": [
+    135652112
+   ],
+   "datum": "2026-06-26",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8826139c5787f13b3e4f00260a36e9a6/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Idolinjo%20EVIAN"
+  },
+  {
+   "id": 1012193341,
+   "titel": "COMEBACCC",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-06-26",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2bb2ecf73aebc7037f7f14e5cd7c5940/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20COMEBACCC"
+  },
+  {
+   "id": 1013938981,
+   "titel": "Wie viele Tränen",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-06-26",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/136719ca2d7c48a1528dc003e9f0c894/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Wie%20viele%20Tr%C3%A4nen"
+  },
+  {
+   "id": 1012826761,
+   "titel": "dele alli",
+   "kuenstler": [
+    "Pepino"
+   ],
+   "kuenstler_ids": [
+    655664
+   ],
+   "datum": "2026-06-25",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e94338d936aa9831d68a02223b576da4/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pepino%20dele%20alli"
+  },
+  {
+   "id": 1007044461,
+   "titel": "BLN",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-06-19",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3bc6ff3ce459d8d50d3471bce6e72ce6/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20BLN"
+  },
+  {
+   "id": 1005585801,
+   "titel": "Rhythm",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-06-17",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/af3c6af1f33f0f94a5c4ca92577845c1/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Rhythm"
+  },
+  {
+   "id": 1003300851,
+   "titel": "ARDA SAATÇI",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-06-14",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/277415b6657bd638eda29ee8476e43af/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20ARDA%20SAAT%C3%87I"
+  },
+  {
+   "id": 996267761,
+   "titel": "MADAME",
+   "kuenstler": [
+    "Idolinjo"
+   ],
+   "kuenstler_ids": [
+    135652112
+   ],
+   "datum": "2026-06-05",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ae817cd8909b53070963d1c751e20746/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Idolinjo%20MADAME"
+  },
+  {
+   "id": 996267871,
+   "titel": "JORDAN BELFORT INTERLUDE",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-06-05",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fac29afc244d6d9b7e16597163b1b51f/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20JORDAN%20BELFORT%20INTERLUDE"
+  },
+  {
+   "id": 997264611,
+   "titel": "Kein Limit",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-06-05",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5b4ce96153a9e5794f3d0ed4c3828bd1/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Kein%20Limit"
+  },
+  {
+   "id": 995703681,
+   "titel": "MPP",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-06-01",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d99312dd8262edab121c9f6325405083/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20MPP"
+  },
+  {
+   "id": 995703891,
+   "titel": "8PM",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-06-01",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fec110138ea8afb24890b3ea24597b48/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%208PM"
+  },
+  {
+   "id": 995707471,
+   "titel": "ALC",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-06-01",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/21e02336cd2d1bde57ec6234836ac40a/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20ALC"
+  },
+  {
+   "id": 991530951,
+   "titel": "Cut it",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-05-28",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a774d241960c8b99393d85229d4af43c/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20Cut%20it"
+  },
+  {
+   "id": 988811211,
+   "titel": "LOCKED IN FREESTYLE",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-05-27",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f61109321414e7793b89fa8eceb24084/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20LOCKED%20IN%20FREESTYLE"
+  },
+  {
+   "id": 980350521,
+   "titel": "ONLY ONE",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-05-22",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/64e342f78c7fd60175e183886829d0e5/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20ONLY%20ONE"
+  },
+  {
+   "id": 980925251,
+   "titel": "BRITNEY SPEARS",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-05-15",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1a1cf11c83609c9b6ba34c388cbccc76/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20BRITNEY%20SPEARS"
+  },
+  {
+   "id": 982591121,
+   "titel": "LUCKY FRIDAY",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-05-15",
+   "art": "EP",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/951ed43a6d0cec94b4ea857b9c9b18e4/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20LUCKY%20FRIDAY"
+  },
+  {
+   "id": 982591111,
+   "titel": "90%",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-05-14",
+   "art": "Album",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57c98146f19dfb5813432a691e054bfc/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%2090%25"
+  },
+  {
+   "id": 981437211,
+   "titel": "Prada Sport",
+   "kuenstler": [
+    "Pashanim"
+   ],
+   "kuenstler_ids": [
+    61343932
+   ],
+   "datum": "2026-05-14",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd7a4687c7a5f48fb514ff74eff17d19/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pashanim%20Prada%20Sport"
+  },
+  {
+   "id": 982591051,
+   "titel": "ALX",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-05-13",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/91ddffd0d9319c12acc10df5abb50e88/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20ALX"
+  },
+  {
+   "id": 982591101,
+   "titel": "MPP",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-05-12",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f5d4b02299de89da6b1fcab1ed6565e7/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20MPP"
+  },
+  {
+   "id": 982591071,
+   "titel": "MVA",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-05-11",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83e8a7aa10649a022c242d6cdd6194bc/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20MVA"
+  },
+  {
+   "id": 982591081,
+   "titel": "ALC",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-05-10",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ab0a8361954716ba54e9e559bc7f6295/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20ALC"
+  },
+  {
+   "id": 982591091,
+   "titel": "8PM",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-05-09",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/51a7209e108907568aeb534067e389e5/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%208PM"
+  },
+  {
+   "id": 956527491,
+   "titel": "GEEKIN",
+   "kuenstler": [
+    "Nemzzz"
+   ],
+   "kuenstler_ids": [
+    50619722
+   ],
+   "datum": "2026-05-08",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cdaa534e9779b88c8e402b01b1de38ab/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Nemzzz%20GEEKIN"
+  },
+  {
+   "id": 973355341,
+   "titel": "Tourbillon",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-05-07",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ccbb220071f66ebacd9d1172685cb801/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20Tourbillon"
+  },
+  {
+   "id": 971024321,
+   "titel": "Wach",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-05-01",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bbea8213bfb8bcae6ebca3a78330efe1/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20Wach"
+  },
+  {
+   "id": 966148791,
+   "titel": "PET",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-04-24",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ae65552293f8cae13a47da0545f44da8/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20PET"
+  },
+  {
+   "id": 961028801,
+   "titel": "Aymo (Deluxe Version)",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-04-17",
+   "art": "Album",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b906206188d15e5ea56e29afdde529df/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Aymo%20%28Deluxe%20Version%29"
+  },
+  {
+   "id": 955956301,
+   "titel": "Was wäre wenn?",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-04-10",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce275b79c119a32ec4b5172249e553be/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20Was%20w%C3%A4re%20wenn%3F"
+  },
+  {
+   "id": 952161291,
+   "titel": "+49",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-04-10",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c6d33187b21bcb962986d7e512b0d49/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20%2B49"
+  },
+  {
+   "id": 951401401,
+   "titel": "Twerk",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-04-03",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9e9b4b2d24ce1fdf4844796904bd6633/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Twerk"
+  },
+  {
+   "id": 950349031,
+   "titel": "PIANO REEZ (SRT)",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-04-02",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d502b47237c45b3301867e090dd34d69/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20PIANO%20REEZ%20%28SRT%29"
+  },
+  {
+   "id": 951735181,
+   "titel": "gangster & efendi",
+   "kuenstler": [
+    "Pashanim"
+   ],
+   "kuenstler_ids": [
+    61343932
+   ],
+   "datum": "2026-04-02",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/14235a41227d733a2b7238895c9b08d3/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pashanim%20gangster%20%26%20efendi"
+  },
+  {
+   "id": 941500311,
+   "titel": "TOX",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-03-27",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b34c20ea9a9fd2f79a7ce37fe38a0f4/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20TOX"
+  },
+  {
+   "id": 946067211,
+   "titel": "Que pasa",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-03-27",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2f076d34267b9fc77a07fa826b329c22/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Que%20pasa"
+  },
+  {
+   "id": 941382301,
+   "titel": "FABRIZIO ROMANO",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-03-20",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b22c1877148f95ee1e0105cc8e4e5feb/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20FABRIZIO%20ROMANO"
+  },
+  {
+   "id": 936495131,
+   "titel": "QUARTER ZIP",
+   "kuenstler": [
+    "Idolinjo"
+   ],
+   "kuenstler_ids": [
+    135652112
+   ],
+   "datum": "2026-03-13",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a21e2be3d692a6b96b3389ae969c1a51/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Idolinjo%20QUARTER%20ZIP"
+  },
+  {
+   "id": 936495811,
+   "titel": "Xalaz",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-03-13",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b3ea3a0bd3fb97394b920a82d1211899/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20Xalaz"
+  },
+  {
+   "id": 937111321,
+   "titel": "freshfly",
+   "kuenstler": [
+    "Pepino"
+   ],
+   "kuenstler_ids": [
+    655664
+   ],
+   "datum": "2026-03-12",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4d223761f3790da18ced2f0174f7cdf5/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pepino%20freshfly"
+  },
+  {
+   "id": 920873241,
+   "titel": "CDY",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-03-06",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/94da72e732dbc0cc500d5bdf47ef162c/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20CDY"
+  },
+  {
+   "id": 920720161,
+   "titel": "G-SHOCK",
+   "kuenstler": [
+    "Idolinjo"
+   ],
+   "kuenstler_ids": [
+    135652112
+   ],
+   "datum": "2026-02-20",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/382aef7951d3ec837eed15db8d6c5a1a/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Idolinjo%20G-SHOCK"
+  },
+  {
+   "id": 917574271,
+   "titel": "700 PFERDE / UP SEHEN",
+   "kuenstler": [
+    "reezy"
+   ],
+   "kuenstler_ids": [
+    5719412
+   ],
+   "datum": "2026-02-15",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9d86414d4d2838a9a68b224e69d3a6ea/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/reezy%20700%20PFERDE%20%2F%20UP%20SEHEN"
+  },
+  {
+   "id": 903863412,
+   "titel": "UZI",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-02-13",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/870c71327c267dc96230adb30b9ba395/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20UZI"
+  },
+  {
+   "id": 910627291,
+   "titel": "Rick",
+   "kuenstler": [
+    "Yc"
+   ],
+   "kuenstler_ids": [
+    1353458
+   ],
+   "datum": "2026-02-06",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d009be61615446e968faa235e1766353/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Yc%20Rick"
+  },
+  {
+   "id": 910627311,
+   "titel": "Tash Bolivia",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-02-06",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c6a2dc10c18088ea8714191d3f258658/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Tash%20Bolivia"
+  },
+  {
+   "id": 911317541,
+   "titel": "osdorf",
+   "kuenstler": [
+    "Pepino"
+   ],
+   "kuenstler_ids": [
+    655664
+   ],
+   "datum": "2026-02-05",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/14546fa267181fb86f44765a5ac096fd/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pepino%20osdorf"
+  },
+  {
+   "id": 896642862,
+   "titel": "AJAX",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-01-30",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/66e87d4c13aa66a5327f2c8f134d7946/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20AJAX"
+  },
+  {
+   "id": 896701592,
+   "titel": "OUD satin mood",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-01-30",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ef2ef497bfd1132f4caf9ad15a8975f/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20OUD%20satin%20mood"
+  },
+  {
+   "id": 887123122,
+   "titel": "XXX",
+   "kuenstler": [
+    "LACAZETTE"
+   ],
+   "kuenstler_ids": [
+    98550832
+   ],
+   "datum": "2026-01-16",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c1ccb539554e5177c35e6492cb41e12d/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/LACAZETTE%20XXX"
+  },
+  {
+   "id": 896281032,
+   "titel": "Fremder Mann",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-01-16",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2f04da5a5988182c15943cbb2060a83/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Fremder%20Mann"
+  },
+  {
+   "id": 888708592,
+   "titel": "Ta3al sucken",
+   "kuenstler": [
+    "Aymen"
+   ],
+   "kuenstler_ids": [
+    319189
+   ],
+   "datum": "2026-01-02",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b5038123893dd873eb6d1cd3ff400e8/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Aymen%20Ta3al%20sucken"
+  }
+ ],
+ "bekannt": {
+  "50619722": [
+   71654652,
+   93772202,
+   99141162,
+   224587332,
+   322071077,
+   325957517,
+   359635647,
+   364904017,
+   365675277,
+   366304147,
+   368704377,
+   372493687,
+   403281317,
+   422605707,
+   432750697,
+   442859965,
+   452365125,
+   493934831,
+   498059871,
+   507549611,
+   517896972,
+   531170632,
+   544890912,
+   555766442,
+   556344372,
+   559410662,
+   577347261,
+   598120822,
+   616233312,
+   644641111,
+   645697901,
+   651618741,
+   666639781,
+   676699521,
+   678847441,
+   701081721,
+   717811721,
+   742271721,
+   753706621,
+   766958291,
+   778067701,
+   816233761,
+   833196771,
+   854425362,
+   855207492,
+   956527491,
+   988811211,
+   996507841,
+   1029095312,
+   1041434792,
+   1043875022,
+   1047960682,
+   1069377901,
+   1069378061,
+   1069425111,
+   1140587391,
+   1142868471,
+   1142868501,
+   1142868641,
+   1151870351
+  ],
+  "655664": [
+   240852082,
+   741386711,
+   753312431,
+   778982831,
+   796278221,
+   831574721,
+   858933592,
+   865719342,
+   911317541,
+   937111321,
+   1012826761,
+   1029345762,
+   1040637782,
+   1109767002,
+   1148971461,
+   1167278472
+  ],
+  "135652112": [
+   439521287,
+   582693442,
+   642357361,
+   653419791,
+   679537461,
+   693512411,
+   704544461,
+   714346931,
+   730650301,
+   759152541,
+   783962871,
+   805246721,
+   818353351,
+   837546512,
+   849870662,
+   863515552,
+   873435782,
+   920720161,
+   936495131,
+   996267761,
+   1012192701,
+   1028692862,
+   1131581911,
+   1150492241,
+   1164862522
+  ],
+  "1353458": [
+   538796462,
+   596407822,
+   641371691,
+   668666091,
+   678847441,
+   718405141,
+   739642041,
+   759899121,
+   773358711,
+   816621421,
+   825892471,
+   841559472,
+   910627291,
+   936495811,
+   955956301,
+   991530951,
+   1023254331,
+   1062611241,
+   1071387632,
+   1071497562,
+   1079559412,
+   1103110882,
+   1116266502,
+   1132054231,
+   1136616881,
+   1162050132,
+   1167408262
+  ],
+  "5719412": [
+   48562352,
+   54054082,
+   56444662,
+   58814452,
+   58814512,
+   58815642,
+   58850072,
+   72088592,
+   74361482,
+   76391802,
+   80816582,
+   84804332,
+   87112492,
+   89747832,
+   100749282,
+   115804142,
+   125278132,
+   143169552,
+   143362532,
+   149686962,
+   152248372,
+   167593062,
+   170647962,
+   171126252,
+   187070862,
+   205349272,
+   225199682,
+   249463612,
+   280838991,
+   291124272,
+   311070097,
+   319310697,
+   345582857,
+   367137127,
+   369304377,
+   371352497,
+   388249167,
+   404207607,
+   417014137,
+   433395017,
+   434201897,
+   437128967,
+   474555025,
+   501352961,
+   501936081,
+   501938741,
+   525982562,
+   554679502,
+   566215841,
+   572680891,
+   579163321,
+   587178322,
+   595092202,
+   606250052,
+   620925671,
+   641460211,
+   645540591,
+   647591781,
+   667290361,
+   686106681,
+   702663991,
+   709523901,
+   732263911,
+   742325241,
+   742963961,
+   746567611,
+   755697531,
+   771001211,
+   779354781,
+   787930071,
+   801498911,
+   815303671,
+   863665312,
+   866177772,
+   869590372,
+   875984312,
+   879327732,
+   880739052,
+   917574271,
+   941382301,
+   950349031,
+   971024321,
+   980925251,
+   996267871,
+   1003300851,
+   1012193341,
+   1013940201,
+   1028693542,
+   1051166172,
+   1116047272,
+   1120084852,
+   1121299022,
+   1121301392,
+   1130924381,
+   1149445011,
+   1151598981
+  ],
+  "98550832": [
+   584273032,
+   592995722,
+   600073292,
+   603896232,
+   609297452,
+   617861101,
+   635993591,
+   647018341,
+   657104681,
+   666908481,
+   670258091,
+   676994441,
+   678794211,
+   680395491,
+   694597841,
+   697480561,
+   704858061,
+   732084691,
+   742195531,
+   753349511,
+   764016521,
+   775845001,
+   784083311,
+   792456991,
+   816855571,
+   828349181,
+   838679002,
+   870484652,
+   871298052,
+   871298072,
+   887123122,
+   896642862,
+   903863412,
+   920873241,
+   941500311,
+   952161291,
+   966148791,
+   973355341,
+   982591051,
+   982591071,
+   982591081,
+   982591091,
+   982591101,
+   982591111,
+   982591121,
+   995703681,
+   995703891,
+   995707471,
+   1007044461,
+   1022260591,
+   1039853552,
+   1057540612,
+   1065211571,
+   1073500102,
+   1078654012,
+   1113999892,
+   1125338262,
+   1142506861,
+   1159101611,
+   1162469442,
+   1164396432
+  ],
+  "319189": [
+   460317555,
+   492602811,
+   512281921,
+   526934942,
+   541226832,
+   547415202,
+   556641282,
+   580138921,
+   582975372,
+   596499512,
+   612642562,
+   614746912,
+   623615031,
+   627158561,
+   647747761,
+   657648011,
+   664063091,
+   680007171,
+   680465061,
+   687724191,
+   700054521,
+   710816011,
+   736699781,
+   742306081,
+   752015821,
+   759793151,
+   766850431,
+   772095121,
+   774150201,
+   775819081,
+   780598611,
+   783030791,
+   788133421,
+   799963231,
+   808765151,
+   820129881,
+   822078931,
+   829786371,
+   833627571,
+   841559562,
+   849871272,
+   858729322,
+   868338682,
+   873435822,
+   888708592,
+   896281032,
+   896701592,
+   910627311,
+   946067211,
+   951401401,
+   961028801,
+   980350521,
+   997264611,
+   1005585801,
+   1013938981,
+   1019471791,
+   1024696121,
+   1036002992,
+   1043918132,
+   1053093172,
+   1058649512,
+   1064114771,
+   1075418182,
+   1080559852
+  ],
+  "61343932": [
+   122799482,
+   123334072,
+   147619882,
+   194822112,
+   212257142,
+   238250642,
+   281633892,
+   332822057,
+   360738207,
+   396086127,
+   442934565,
+   478651765,
+   525063912,
+   589962662,
+   596369482,
+   597882762,
+   644126651,
+   653326221,
+   681674041,
+   748738281,
+   762727021,
+   816671721,
+   856639782,
+   949140091,
+   951735181,
+   981437211,
+   1023525861,
+   1029209012,
+   1034833772
+  ]
+ }
+}
