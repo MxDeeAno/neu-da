@@ -92,8 +92,8 @@ def push(r):
 
 def koppeln():
     """Antwortet jedem, der dem Bot geschrieben hat, mit seiner eigenen Chat-Nummer."""
-    updates = telegram("getUpdates", {"timeout": 20, "allowed_updates": ["message"]})
-    print(f"Token gehoert zum Bot: {telegram('getMe', {}).get('first_name')}, {len(updates)} Eingang")
+    updates = telegram("getUpdates", {"timeout": 20, "offset": -10, "allowed_updates": ["message"]})
+    print(f"Token gehoert zum Bot: {telegram('getMe', {}).get('username')}, {len(updates)} Eingang")
     chats = {u["message"]["chat"]["id"] for u in updates
              if u.get("message", {}).get("chat", {}).get("type") == "private"}
     for c in chats:
