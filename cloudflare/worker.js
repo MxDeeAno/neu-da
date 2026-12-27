@@ -13,7 +13,9 @@ const HILFE = `Das kann ich:
 /zeit: Uhrzeit hinzufügen, z. B. /zeit 14:30
 /zeitweg: Uhrzeit entfernen, z. B. /zeitweg 14:30
 /pruefen: Jetzt sofort nach neuen Songs suchen
-/help: Alle Befehle anzeigen`;
+/help: Alle Befehle anzeigen
+
+Kommen Songs vom falschen Künstler? Entferne ihn und schick /neu mit dem Link zu seiner Seite bei Apple Music.`;
 
 const wert = (env, k) => (env[k] || "").trim();
 const zahl = n => String(n || 0).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
@@ -72,8 +74,13 @@ async function deezer(pfad) {
 async function neu(env, arg) {
   if (!arg) return sage(env, "Schreib den Namen dazu, zum Beispiel: /neu Pashanim");
   const m = arg.match(/deezer\.com\/(?:\w+\/)?artist\/(\d{1,15})/) || arg.match(/^id:(\d{1,15})$/);
+  const ap = arg.match(/music\.apple\.com\/\S*artist\/(?:[^\/\s]+\/)?(\d{1,15})/);
   let a, andere = [];
-  if (m) {
+  if (ap) {
+    const r = await (await fetch(`https://itunes.apple.com/lookup?id=${ap[1]}&country=DE`)).json();
+    if (r.results?.[0]?.wrapperType !== "artist") return sage(env, "Diesen Künstler gibt es bei Apple Music nicht.");
+    a = { id: r.results[0].artistId, name: r.results[0].artistName, quelle: "apple" };
+  } else if (m) {
     a = await deezer(`artist/${m[1]}`);
     if (a.error) return sage(env, "Diesen Künstler gibt es bei Deezer nicht.");
   } else {
@@ -84,11 +91,12 @@ async function neu(env, arg) {
       treffer.slice(0, 5).map(t => `${t.name} (${zahl(t.nb_fan)} Fans)\n/neu_${t.id}`).join("\n"));
     a = genau[0]; andere = genau.slice(1, 4);
   }
-  const ok = await aendere(env, "kuenstler.json", l => l.some(k => k.id === a.id) ? null : [...l, { id: a.id, name: a.name }]);
+  const ok = await aendere(env, "kuenstler.json", l => l.some(k => k.id === a.id) ? null : [...l, a.quelle ? { id: a.id, name: a.name, quelle: a.quelle } : { id: a.id, name: a.name }]);
   if (!ok) return sage(env, `${a.name} ist schon auf deiner Liste.`);
-  let text = `${a.name} ist jetzt dabei (${zahl(a.nb_fan)} Fans).\nFalsch? /weg_${a.id}`;
+  let text = `${a.name} ist jetzt dabei (${a.quelle ? "Apple Music" : zahl(a.nb_fan) + " Fans"}).\nFalsch? /weg_${a.id}`;
   if (andere.length) text += "\n\nAndere mit dem Namen:\n" + andere.map(t => `${zahl(t.nb_fan)} Fans: /neu_${t.id}`).join("\n");
-  try {
+  if (a.quelle) await sage(env, text);
+  else try {
     await telegram(env, "sendPhoto", { chat_id: wert(env, "TELEGRAM_CHAT"), photo: a.picture_medium, caption: text });
   } catch { await sage(env, text); }
   await suche(env);
@@ -101,7 +109,7 @@ async function weg(env, arg) {
     return raus.length ? l.filter(k => !raus.includes(k)) : null;
   });
   if (!ok) return sage(env, "Den habe ich nicht auf deiner Liste. Mit /liste siehst du alle.");
-  await sage(env, `${raus[0].name} ist entfernt.\nDoch behalten? /neu_${raus[0].id}`);
+  await sage(env, `${raus[0].name} ist entfernt.\nDoch behalten? ${raus[0].quelle ? `/neu https://music.apple.com/de/artist/${raus[0].id}` : `/neu_${raus[0].id}`}`);
   await suche(env);
 }
 
@@ -126,7 +134,7 @@ async function zeit(env, wort, arg) {
 
 async function befehl(env, text) {
   let [wort, ...rest] = text.trim().split(/\s+/);
-  let arg = rest.join(" ").slice(0, 100);
+  let arg = rest.join(" ").slice(0, 200);
   wort = klein(wort).split("@")[0];
   const m = wort.match(/^\/(neu|weg)_(\d{1,15})$/);
   if (m) { wort = "/" + m[1]; arg = "id:" + m[2]; }

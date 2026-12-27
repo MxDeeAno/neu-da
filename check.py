@@ -4,6 +4,7 @@ from datetime import date, datetime, time as dtime, timedelta
 from zoneinfo import ZoneInfo
 
 API = os.environ.get("DEEZER_API", "https://api.deezer.com")
+APPLE = os.environ.get("APPLE_API", "https://itunes.apple.com")
 TG = os.environ.get("TELEGRAM_API", "https://api.telegram.org")
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 CHAT = os.environ.get("TELEGRAM_CHAT", "").strip()
@@ -60,6 +61,25 @@ def alben(kid):
         d = hole(url)
         alle += d["data"]
         url = d.get("next")
+    return alle
+
+
+def alben_apple(kid):
+    """Wie alben(), aber aus Apples Katalog. Fuer Namen, die Deezer vermischt."""
+    d = hole(f"{APPLE}/lookup?id={kid}&entity=album&country=DE&limit=200&sort=recent")["results"]
+    if not d:
+        raise RuntimeError("Apple kennt die Nummer nicht")
+    alle = []
+    for a in d:
+        if a.get("wrapperType") != "collection":
+            continue
+        titel, art = a["collectionName"], "album"
+        for ende, typ in ((" - Single", "single"), (" - EP", "ep")):
+            if titel.endswith(ende):
+                titel, art = titel[:-len(ende)], typ
+        alle.append({"id": f"a{a['collectionId']}", "title": titel, "record_type": art,
+                     "release_date": a.get("releaseDate", "")[:10],
+                     "cover_medium": a.get("artworkUrl100", "").replace("100x100", "500x500")})
     return alle
 
 
@@ -203,7 +223,7 @@ def befehl(text, liste, zeiten):
         else:
             for k in weg:
                 liste.remove(k)
-            sage(f"{weg[0]['name']} ist entfernt.\nDoch behalten? /neu_{weg[0]['id']}")
+            sage(f"{weg[0]['name']} ist entfernt.")
             return True
     elif wort in ("/zeit", "/zeitweg"):
         m = re.fullmatch(r"(\d{1,2})[:.](\d{2})(?: ?uhr)?", arg.casefold())
@@ -301,13 +321,14 @@ def main():
     liste, zeiten = auftraege(lade("kuenstler.json", []), lade("zeiten.json", ZEITEN))
     alt = lade("releases.json", {})
     bekannt_alt = alt.get("bekannt", {})
-    bekannt, gefunden, neu, fehler = {}, {}, [], []
+    bekannt, gefunden, neu, fehler, offen = {}, {}, [], [], {}
+    schon = {x for l in bekannt_alt.values() for x in l}    # bei einem anderen Kuenstler schon gemeldet
 
     for k in liste:
         try:
             if not k.get("id"):
                 k["id"], k["name"] = finde_id(k["name"])
-            eigene = alben(k["id"])
+            eigene = (alben_apple if k.get("quelle") == "apple" else alben)(k["id"])
         except Exception as e:
             print(f"FEHLER {k['name']}: {e}")
             fehler.append(k["name"])
@@ -333,7 +354,10 @@ def main():
             alter = (HEUTE - tag(a)).days
             if alter > ZEIGEN_TAGE and i > 0:
                 continue
-            r = gefunden.get(a["id"])
+            r = gefunden.get(a["id"]) or next((    # dasselbe Release aus der anderen Quelle
+                x for x in gefunden.values() if x["titel"].casefold() == a["title"].casefold()
+                and x["datum"] == a["release_date"]
+                and str(x["id"]).startswith("a") != str(a["id"]).startswith("a")), None)
             if r:
                 if k["id"] not in r["kuenstler_ids"]:
                     r["kuenstler"].append(k["name"])
@@ -346,8 +370,10 @@ def main():
                     "art": ART.get(a.get("record_type"), "Release"),
                     "cover": a.get("cover_medium") or "",
                     "spotify": f"https://open.spotify.com/search/{such}"}
-            if not erster_lauf and a["id"] not in vorher and alter <= MELDEN_TAGE and r not in neu:
-                neu.append(r)
+            if not erster_lauf and a["id"] not in vorher and alter <= MELDEN_TAGE and r["id"] not in schon:
+                if r not in neu:
+                    neu.append(r)
+                offen.setdefault(r["id"], []).append((schl, a["id"]))
         print(f"{k['name']}: {len(eigene)} Releases")
         time.sleep(0.3)
 
@@ -359,9 +385,8 @@ def main():
         except Exception as e:
             push_fehler += 1
             print("Push fehlgeschlagen, naechster Lauf versucht es erneut:", e)
-            for kid in r["kuenstler_ids"]:
-                if str(kid) in bekannt:
-                    bekannt[str(kid)] = [x for x in bekannt[str(kid)] if x != r["id"]]
+            for kid, rid in offen[r["id"]]:
+                bekannt[kid] = [x for x in bekannt[kid] if x != rid]
 
     speichere("kuenstler.json", liste)
     speichere("zeiten.json", zeiten)
