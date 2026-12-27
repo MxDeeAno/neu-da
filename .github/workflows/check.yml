@@ -1,12 +1,9 @@
 name: Neue Songs suchen
 on:
   schedule:
-    # GitHub rechnet in UTC. 00:05 und 18:00 deutscher Zeit, je einmal fuer
-    # Winter- und Sommerzeit. Der Schritt "Uhrzeit" laesst nur die passenden durch.
-    - cron: "5 23 * * *"   # Winter 00:05
-    - cron: "0 17 * * *"   # Winter 18:00
-    - cron: "5 22 * * *"   # Sommer 00:05
-    - cron: "0 16 * * *"   # Sommer 18:00
+    # Schaut oft kurz nach, ob eine Uhrzeit aus zeiten.json erreicht ist.
+    # Nur dann wird wirklich gesucht. Uhrzeiten aendert man in der App.
+    - cron: "0,5,15,30,45 * * * *"
   workflow_dispatch:
     inputs:
       test_push:
@@ -24,26 +21,26 @@ jobs:
   check:
     if: github.event_name != 'issues' || github.event.issue.user.login == github.repository_owner
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUES_DATEI: /tmp/issues.json
     steps:
-      - name: Uhrzeit
-        id: zeit
-        env:
-          PLAN: ${{ github.event.schedule }}
-        run: |
-          case "$(TZ=Europe/Berlin date +%z) $PLAN" in
-            "+0100 5 22 "*|"+0100 0 16 "*|"+0200 5 23 "*|"+0200 0 17 "*) echo "los=nein" ;;
-            *) echo "los=ja" ;;
-          esac | tee -a "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
-        if: steps.zeit.outputs.los == 'ja'
         with:
           ref: ${{ github.event.repository.default_branch }}
+      - name: Ist etwas zu tun?
+        id: zeit
+        run: |
+          gh issue list --repo "$GITHUB_REPOSITORY" --author "$GITHUB_REPOSITORY_OWNER" --state open --limit 100 --json number,title > "$ISSUES_DATEI"
+          los=$(python3 check.py --faellig)
+          if [ "$GITHUB_EVENT_NAME" != schedule ] || [ "$(cat "$ISSUES_DATEI")" != "[]" ]; then los=ja; fi
+          echo "los=$los" | tee -a "$GITHUB_OUTPUT"
       - name: Releases pruefen
         if: steps.zeit.outputs.los == 'ja'
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
-          ISSUE_TITLE: ${{ github.event.issue.title }}
           TEST_PUSH: ${{ inputs.test_push }}
         run: python3 check.py
       - name: Speichern
@@ -51,12 +48,13 @@ jobs:
         run: |
           git config user.name "neu-da"
           git config user.email "actions@users.noreply.github.com"
-          git add kuenstler.json releases.json
+          git add kuenstler.json releases.json zeiten.json
           git diff --cached --quiet || (git commit -m "Stand aktualisiert" && git pull --rebase && git push)
-      - name: Issue schliessen
-        if: github.event_name == 'issues'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh issue close ${{ github.event.issue.number }} --repo "$GITHUB_REPOSITORY"
+      - name: Issues schliessen
+        if: steps.zeit.outputs.los == 'ja'
+        run: |
+          for n in $(python3 -c 'import json,os;print(*[i["number"] for i in json.load(open(os.environ["ISSUES_DATEI"])) if i["title"].startswith(("+ ","- ","Uhrzeit "))])'); do
+            gh issue close "$n" --repo "$GITHUB_REPOSITORY"
+          done
       - name: Fehler melden
         run: test ! -f /tmp/fehler

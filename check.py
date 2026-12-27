@@ -1,17 +1,19 @@
 """Prueft neue Releases der Kuenstler aus kuenstler.json und schickt Nachrichten ueber einen Telegram-Bot."""
 import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, time as dtime, timedelta
 from zoneinfo import ZoneInfo
 
 API = os.environ.get("DEEZER_API", "https://api.deezer.com")
 TG = os.environ.get("TELEGRAM_API", "https://api.telegram.org")
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 CHAT = os.environ.get("TELEGRAM_CHAT", "").strip()
-ISSUE = os.environ.get("ISSUE_TITLE", "").strip()
-JETZT = datetime.now(ZoneInfo("Europe/Berlin"))
+ZONE = ZoneInfo("Europe/Berlin")
+JETZT = (datetime.fromisoformat(os.environ["TEST_JETZT"]) if os.environ.get("TEST_JETZT")
+         else datetime.now(ZONE)).astimezone(ZONE)
 HEUTE = JETZT.date()
 MELDEN_TAGE = 30     # aeltere Neueintraege sind meist nur Re-Uploads
 ZEIGEN_TAGE = 365
+ZEITEN = ["00:05", "18:00"]
 ART = {"album": "Album", "single": "Single", "ep": "EP", "compile": "Compilation"}
 
 
@@ -107,19 +109,39 @@ def koppeln():
         sys.exit("Noch keine Nachricht an den Bot gefunden")
 
 
-def issue_anwenden(liste):
-    m = re.fullmatch(r"(\+|-) (.{1,100}) \[(\d{1,15})\]", ISSUE)
-    if not m:
-        return liste
-    plus, name, kid = m[1] == "+", m[2], int(m[3])
-    liste = [k for k in liste if k["id"] != kid]
-    if plus:
-        liste.append({"id": kid, "name": name})
-    return liste
+def auftraege(liste, zeiten):
+    """Wendet alle offenen Issues des Besitzers an, die aelteste zuerst."""
+    for i in sorted(lade(os.environ.get("ISSUES_DATEI", ""), []), key=lambda x: x["number"]):
+        titel = i["title"].strip()
+        if m := re.fullmatch(r"(\+|-) (.{1,100}) \[(\d{1,15})\]", titel):
+            kid = int(m[3])
+            liste = [k for k in liste if k["id"] != kid]
+            if m[1] == "+":
+                liste.append({"id": kid, "name": m[2]})
+        elif m := re.fullmatch(r"Uhrzeit (\+|-) ((?:[01]\d|2[0-3]):[0-5]\d)", titel):
+            neu = set(zeiten) - {m[2]} if m[1] == "-" else set(zeiten) | {m[2]}
+            if neu and len(neu) <= 24:      # die letzte Uhrzeit bleibt stehen
+                zeiten = sorted(neu)
+    return liste, zeiten
+
+
+def faellig():
+    """Ist seit der letzten Pruefung eine der eingestellten Uhrzeiten vergangen?"""
+    stand = lade("releases.json", {}).get("stand")
+    if not stand:
+        return True
+    letzte = datetime.fromisoformat(stand)
+    for z in lade("zeiten.json", ZEITEN):
+        h, m = map(int, z.split(":"))
+        for tage in (0, 1):
+            t = datetime.combine(HEUTE - timedelta(days=tage), dtime(h, m), JETZT.tzinfo)
+            if letzte < t <= JETZT:
+                return True
+    return False
 
 
 def main():
-    liste = issue_anwenden(lade("kuenstler.json", []))
+    liste, zeiten = auftraege(lade("kuenstler.json", []), lade("zeiten.json", ZEITEN))
     alt = lade("releases.json", {})
     bekannt_alt = alt.get("bekannt", {})
     bekannt, gefunden, neu, fehler = {}, {}, [], []
@@ -185,6 +207,7 @@ def main():
                     bekannt[str(kid)] = [x for x in bekannt[str(kid)] if x != r["id"]]
 
     speichere("kuenstler.json", liste)
+    speichere("zeiten.json", zeiten)
     speichere("releases.json", {
         "stand": JETZT.isoformat(timespec="minutes"), "fehler": fehler,
         "releases": sorted(gefunden.values(), key=lambda r: r["datum"], reverse=True),
@@ -203,4 +226,7 @@ def main():
         open(os.environ.get("FEHLER_DATEI", "/tmp/fehler"), "w").write("1")
 
 
-main()
+if "--faellig" in sys.argv:
+    print("ja" if faellig() else "nein")
+else:
+    main()
