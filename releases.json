@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27T18:56+01:00",
+ "stand": "2026-12-27T19:07+01:00",
  "fehler": [],
  "releases": [
   {
@@ -15,34 +15,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/70dd83abf148bf06870206a8d4bae663/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/madk1d%20%D0%B2%D1%80%D0%B5%D0%B4%D0%BD%D0%BE"
-  },
-  {
-   "id": 1164780412,
-   "titel": "MERRY CHRISTMAS DREW",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-12-25",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/34fcff722177126ac8e32fe7da9e6c12/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20MERRY%20CHRISTMAS%20DREW"
-  },
-  {
-   "id": 1176181101,
-   "titel": "TASHA",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-12-25",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/18d68cee5bd08a59e199120cd93b4dbc/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20TASHA"
   },
   {
    "id": 1175787801,
@@ -101,34 +73,6 @@
    "spotify": "https://open.spotify.com/search/SHABAB%20GEWITTER"
   },
   {
-   "id": 1172857912,
-   "titel": "4U",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-12-18",
-   "art": "Album",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/77559c60b5f856830fcb5bd2e6821edd/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%204U"
-  },
-  {
-   "id": 1164780402,
-   "titel": "MALAIKA'S LAST DAY",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-12-18",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/58c2b1a27642c07a4b633f639706bb58/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20MALAIKA%27S%20LAST%20DAY"
-  },
-  {
    "id": 1149209571,
    "titel": "GIFT",
    "kuenstler": [
@@ -141,6 +85,20 @@
    "art": "Album",
    "cover": "https://cdn-images.dzcdn.net/images/cover/b101bd2192665e8d3faf66a505074cb5/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/ceevon%20GIFT"
+  },
+  {
+   "id": "a6845637690",
+   "titel": "FDW",
+   "kuenstler": [
+    "KAZU"
+   ],
+   "kuenstler_ids": [
+    1455632431
+   ],
+   "datum": "2026-12-18",
+   "art": "Single",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/9d/80/789d8046-b8e6-69cd-8fa9-c152c0403199/196875087182.jpg/500x500bb.jpg",
+   "spotify": "https://open.spotify.com/search/KAZU%20FDW"
   },
   {
    "id": 1167278472,
@@ -199,34 +157,6 @@
    "spotify": "https://open.spotify.com/search/MiyaGi%20SUSPENSE"
   },
   {
-   "id": 1161447531,
-   "titel": "Pu**y So Good",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-12-11",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/77559c60b5f856830fcb5bd2e6821edd/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20Pu%2A%2Ay%20So%20Good"
-  },
-  {
-   "id": 1164792862,
-   "titel": "FRIEND OR FOE",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-12-11",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/9ad4d80016ffb22a9c438a4c619d1001/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20FRIEND%20OR%20FOE"
-  },
-  {
    "id": 1149209621,
    "titel": "NEW YORK",
    "kuenstler": [
@@ -257,20 +187,6 @@
    "spotify": "https://open.spotify.com/search/Yc%20BLACK%20%28Remix%29"
   },
   {
-   "id": 1164821392,
-   "titel": "MOYONI",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-12-09",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/ec518597b861f3c40bf557a944bb9eb9/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20MOYONI"
-  },
-  {
    "id": 1161377331,
    "titel": "Nordrhein-West",
    "kuenstler": [
@@ -285,32 +201,32 @@
    "spotify": "https://open.spotify.com/search/Soufi%20Nordrhein-West"
   },
   {
-   "id": 1161376791,
+   "id": "a6839686467",
    "titel": "16. STOCK",
    "kuenstler": [
     "Mokka"
    ],
    "kuenstler_ids": [
-    148993
+    1892403746
    ],
    "datum": "2026-12-06",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/18efa15ff6268864e5d5c60854839619/250x250-000000-80-0-0.jpg",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/85/e2/6d85e2fb-9822-047a-2a36-390f7c041239/196874956489.jpg/500x500bb.jpg",
    "spotify": "https://open.spotify.com/search/Mokka%2016.%20STOCK"
   },
   {
-   "id": 1164757072,
-   "titel": "AISEE",
+   "id": "a6839684881",
+   "titel": "Rihanna",
    "kuenstler": [
-    "Azu"
+    "KAZU"
    ],
    "kuenstler_ids": [
-    4896254
+    1455632431
    ],
    "datum": "2026-12-06",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/4c946c761fb7d5430ffa9cff95853364/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20AISEE"
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/8b/b3/218bb39a-8700-5b0b-8729-09e280465484/196874956458.jpg/500x500bb.jpg",
+   "spotify": "https://open.spotify.com/search/KAZU%20Rihanna"
   },
   {
    "id": 1159101611,
@@ -369,90 +285,6 @@
    "spotify": "https://open.spotify.com/search/LACAZETTE%20GTA"
   },
   {
-   "id": 1164757112,
-   "titel": "WAY2MUCH",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-12-03",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/79161fa7fd9b702774f671197bc751c1/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20WAY2MUCH"
-  },
-  {
-   "id": 1164795952,
-   "titel": "UKIMYA",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-12-02",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/c482227888484ee6ea85b087ed13ef75/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20UKIMYA"
-  },
-  {
-   "id": 1156883391,
-   "titel": "MONSTER GIRL",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-12-01",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/7c2b8d5708b83f20e9584c98a2ebdcc3/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20MONSTER%20GIRL"
-  },
-  {
-   "id": 1158560871,
-   "titel": "DEAR FATHER (Demo)",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-12-01",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/4e196d03bf76a9383bbbf83c5df7ce68/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20DEAR%20FATHER%20%28Demo%29"
-  },
-  {
-   "id": 1158171181,
-   "titel": "I FUCKING HATE IT HERE! (Demo)",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-11-30",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/4e196d03bf76a9383bbbf83c5df7ce68/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20I%20FUCKING%20HATE%20IT%20HERE%21%20%28Demo%29"
-  },
-  {
-   "id": 1164804762,
-   "titel": "USUALLY",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-11-30",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/77dff22a10321c7cbc7574301dee30b9/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20USUALLY"
-  },
-  {
    "id": 1156012361,
    "titel": "blackout",
    "kuenstler": [
@@ -481,18 +313,18 @@
    "spotify": "https://open.spotify.com/search/Soufi%20Neusser"
   },
   {
-   "id": 1164749542,
-   "titel": "NEXT TIME",
+   "id": "a6835224739",
+   "titel": "Nike Socken",
    "kuenstler": [
-    "Azu"
+    "KAZU"
    ],
    "kuenstler_ids": [
-    4896254
+    1455632431
    ],
-   "datum": "2026-11-28",
+   "datum": "2026-11-29",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/ad18a96ca5fc2fdf296dceb2c9981d4f/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20NEXT%20TIME"
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/11/49/e8114920-3e90-783a-3c5c-76a92fe3669a/196874955994.jpg/500x500bb.jpg",
+   "spotify": "https://open.spotify.com/search/KAZU%20Nike%20Socken"
   },
   {
    "id": 1148155461,
@@ -525,20 +357,6 @@
    "spotify": "https://open.spotify.com/search/benno%21%20GPS"
   },
   {
-   "id": 1164811552,
-   "titel": "SIJUI",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-11-27",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/e1da1812d6f495a958ac3ccdc0b5341a/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20SIJUI"
-  },
-  {
    "id": 1151598981,
    "titel": "YUKON",
    "kuenstler": [
@@ -551,34 +369,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/fb8ead2c43ca47ef766e7fefd46ffd29/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/reezy%20YUKON"
-  },
-  {
-   "id": 1164826182,
-   "titel": "DARE",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-11-26",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/8a3437172485896db7b065953bf83d0f/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20DARE"
-  },
-  {
-   "id": 1164814972,
-   "titel": "RAFIKI",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-11-24",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/fe88131f26374308bd642d18c0ffbc20/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20RAFIKI"
   },
   {
    "id": 1151343811,
@@ -595,46 +385,32 @@
    "spotify": "https://open.spotify.com/search/youknowmvp%20Be%20Honest"
   },
   {
-   "id": 1151343451,
-   "titel": "Perfekt",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-11-22",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/8c0b43dcddcaed9d2d75bfabf2d4f70f/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20Perfekt"
-  },
-  {
-   "id": 1151343791,
+   "id": "a6834021437",
    "titel": "Gegen die Welt",
    "kuenstler": [
     "Mokka"
    ],
    "kuenstler_ids": [
-    148993
+    1892403746
    ],
    "datum": "2026-11-22",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/60f3a89262a4462b6d6663c87b639d11/250x250-000000-80-0-0.jpg",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/e0/af/5ce0afaf-3e96-5f1a-9e4f-a033172bdd40/196874919842.jpg/500x500bb.jpg",
    "spotify": "https://open.spotify.com/search/Mokka%20Gegen%20die%20Welt"
   },
   {
-   "id": 1164806702,
-   "titel": "POZI",
+   "id": "a6834021021",
+   "titel": "Perfekt",
    "kuenstler": [
-    "Azu"
+    "Mokka"
    ],
    "kuenstler_ids": [
-    4896254
+    1892403746
    ],
    "datum": "2026-11-22",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/58d781b9c8fce79210eef86ed8aee88b/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20POZI"
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/3d/62/783d62d3-8b4f-8159-8c8a-153137e206f4/196874919866.jpg/500x500bb.jpg",
+   "spotify": "https://open.spotify.com/search/Mokka%20Perfekt"
   },
   {
    "id": 1150492241,
@@ -707,6 +483,20 @@
    "spotify": "https://open.spotify.com/search/Soufi%20Wann%20%26%20Wie"
   },
   {
+   "id": "a6827712412",
+   "titel": "Wer is wer?",
+   "kuenstler": [
+    "KAZU"
+   ],
+   "kuenstler_ids": [
+    1455632431
+   ],
+   "datum": "2026-11-15",
+   "art": "Single",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/59/cc/7c59cc8d-2c7f-c842-ffd8-202eb9397361/196874918814.jpg/500x500bb.jpg",
+   "spotify": "https://open.spotify.com/search/KAZU%20Wer%20is%20wer%3F"
+  },
+  {
    "id": 1142506861,
    "titel": "NRC",
    "kuenstler": [
@@ -719,20 +509,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/343444543eb43bb375a3f768b5ed1153/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/LACAZETTE%20NRC"
-  },
-  {
-   "id": 1134462011,
-   "titel": "My Type",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-11-13",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/efc2758c30defaf5e14411a3128ae9f7/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20My%20Type"
   },
   {
    "id": 1139358971,
@@ -761,20 +537,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/4a6abded6cb6db0a6e402feb9ec75434/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/THIZZY52%20BLACK"
-  },
-  {
-   "id": 1135464311,
-   "titel": "kawaki (feat. KAFU)",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-11-08",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/1e5969a7f3144392aa09153769b11557/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20kawaki%20%28feat.%20KAFU%29"
   },
   {
    "id": 1140203491,
@@ -1015,90 +777,6 @@
    "spotify": "https://open.spotify.com/search/KRBK%20%D0%A4%D0%BE%D1%80%D1%82%D1%83%D0%BD%D0%B0"
   },
   {
-   "id": 1128533251,
-   "titel": "RushKuRush",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-10-22",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/c6ab9dc1aa5790ad6e1db68d5520dc3f/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20RushKuRush"
-  },
-  {
-   "id": 1167905592,
-   "titel": "MR. SUKARI",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-10-22",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/8faed7610177bac1635f99792520afb8/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20MR.%20SUKARI"
-  },
-  {
-   "id": 1141193731,
-   "titel": "PROMISES",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-10-21",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/816506706dc54b93bb0ad56f53308137/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20PROMISES"
-  },
-  {
-   "id": 1135883361,
-   "titel": "OVYO",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-10-20",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/052c6bec7bdbed45f5244b4997c02dda/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20OVYO"
-  },
-  {
-   "id": 1140879701,
-   "titel": "NYEUPE",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-10-19",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/14e4065e015973eea67fcc463b4d9f87/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20NYEUPE"
-  },
-  {
-   "id": 1135379641,
-   "titel": "MAPENZI",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-10-17",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/ae48b4d7791e19c5c2acc963a47ecd15/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20MAPENZI"
-  },
-  {
    "id": 1120084852,
    "titel": "NUR DAMIT DU WEISST 3",
    "kuenstler": [
@@ -1125,20 +803,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/2aee77ff90914e77ad874b5bb83bc883/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/SHABAB%20DROGA%20BONITA"
-  },
-  {
-   "id": 1105812442,
-   "titel": "Midnight Train",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-10-16",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/ca127bd292d26905294e7bfa165f5615/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20Midnight%20Train"
   },
   {
    "id": 1120084912,
@@ -1183,20 +847,6 @@
    "spotify": "https://open.spotify.com/search/reezy%20OD%20OD"
   },
   {
-   "id": 1135308701,
-   "titel": "CONFESSION PT 2",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-10-15",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/dc2b77939bdb4dc7b8bc931f7e28acbc/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20CONFESSION%20PT%202"
-  },
-  {
    "id": 1116266502,
    "titel": "Holding on",
    "kuenstler": [
@@ -1209,20 +859,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/cdbb872d27ed11bf0c1de6fca1c86229/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/Yc%20Holding%20on"
-  },
-  {
-   "id": 1135312471,
-   "titel": "JUMATATU",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-10-12",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/d865c86f599a686da36a618e8aeb8cf6/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20JUMATATU"
   },
   {
    "id": 1116047272,
@@ -1365,34 +1001,6 @@
    "spotify": "https://open.spotify.com/search/Soufi%20Sie%20will%20Liebe"
   },
   {
-   "id": 1108106732,
-   "titel": "Kolumbianisch",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-10-01",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/6c8fcfef485939909af5e2b0052ee990/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20Kolumbianisch"
-  },
-  {
-   "id": 1111535642,
-   "titel": "Diario",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-10-01",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/f169505b38a5f97adcbc539de0406d95/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20Diario"
-  },
-  {
    "id": 1103949972,
    "titel": "WALDEMAR HOF",
    "kuenstler": [
@@ -1407,18 +1015,20 @@
    "spotify": "https://open.spotify.com/search/Ufo361%20WALDEMAR%20HOF"
   },
   {
-   "id": 1111484702,
-   "titel": "SOLO PT II",
+   "id": "a6811453651",
+   "titel": "Kolumbianisch",
    "kuenstler": [
-    "Azu"
+    "Mokka",
+    "KAZU"
    ],
    "kuenstler_ids": [
-    4896254
+    1892403746,
+    1455632431
    ],
    "datum": "2026-10-01",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/57f8cd0be2f6f5220b88819dc69d803c/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20SOLO%20PT%20II"
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/f2/0c/05f20cbd-202f-4d1a-eef7-88c2bafde419/196874758939.jpg/500x500bb.jpg",
+   "spotify": "https://open.spotify.com/search/Mokka%20Kolumbianisch"
   },
   {
    "id": 1109068462,
@@ -1435,76 +1045,6 @@
    "spotify": "https://open.spotify.com/search/Amo%20SSJ2"
   },
   {
-   "id": 1111654952,
-   "titel": "ALIVE",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-09-30",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/c8ba873daf5cce8b48c20ccba331a614/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20ALIVE"
-  },
-  {
-   "id": 1111655212,
-   "titel": "2 OF US",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-09-28",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/c188eb9e5749d1fd6f6b1f6d0c3487b3/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%202%20OF%20US"
-  },
-  {
-   "id": 1107987092,
-   "titel": "Verte",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-09-27",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/47cc3678e5bd20e2d0a819e9b096d64f/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20Verte"
-  },
-  {
-   "id": 1111481352,
-   "titel": "SIKUSIKII",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-09-26",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/f2d0b5bd3f01ef1fe72ac8b074a1fb34/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20SIKUSIKII"
-  },
-  {
-   "id": 1107077292,
-   "titel": "Anatomy",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-09-25",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/2e2a1a2e9a9bdf52a1ba68bfb8e589f8/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20Anatomy"
-  },
-  {
    "id": 1100210402,
    "titel": "Bottles",
    "kuenstler": [
@@ -1517,20 +1057,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/f21e8ea71184985e15213071ebc3ea0e/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/youknowmvp%20Bottles"
-  },
-  {
-   "id": 1111559552,
-   "titel": "BAKI",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-09-22",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/491ffaf0cdc50e0b1c25ed7e977e6cfd/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20BAKI"
   },
   {
    "id": 1103110882,
@@ -1645,20 +1171,6 @@
    "spotify": "https://open.spotify.com/search/Amo%20Gangsta%20Chick"
   },
   {
-   "id": 1071938402,
-   "titel": "FORGIVE & FORGET",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-09-15",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/49d6d7c043f543db6ff6ca1d53057506/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20FORGIVE%20%26%20FORGET"
-  },
-  {
    "id": 1073500102,
    "titel": "Gilles",
    "kuenstler": [
@@ -1717,34 +1229,6 @@
    "spotify": "https://open.spotify.com/search/benno%21%20BESTIES"
   },
   {
-   "id": 1071778452,
-   "titel": "SANA",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-09-11",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/1a874f9baa0d7c7d1a5feacbd702855b/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20SANA"
-  },
-  {
-   "id": 1077560722,
-   "titel": "Psychology",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-09-11",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/3cc2f23513050c680857ed5809df0802/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20Psychology"
-  },
-  {
    "id": 1073037042,
    "titel": "WAR NIE WEG",
    "kuenstler": [
@@ -1757,20 +1241,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/6ff0dd76442f44f6cdce2cdfa7e05499/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/Ufo361%20WAR%20NIE%20WEG"
-  },
-  {
-   "id": 1049809662,
-   "titel": "SOON",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-09-09",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/4b48ce9940804d04ed8683c774b11932/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20SOON"
   },
   {
    "id": 1072817812,
@@ -1843,20 +1313,6 @@
    "spotify": "https://open.spotify.com/search/Nemzzz%20LOCKED%20IN"
   },
   {
-   "id": 1049171232,
-   "titel": "Lost in Dreams",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-09-04",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/100949e613a43ae3eb1f2bc11efb4919/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20Lost%20in%20Dreams"
-  },
-  {
    "id": 1069377901,
    "titel": "CLIENTELE (feat. Tunde)",
    "kuenstler": [
@@ -1913,20 +1369,6 @@
    "spotify": "https://open.spotify.com/search/THIZZY52%20AC"
   },
   {
-   "id": 1049809482,
-   "titel": "SAUTI",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-09-03",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/75e3043ea819ac30aab0cf061e00eb81/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20SAUTI"
-  },
-  {
    "id": 1061888412,
    "titel": "Південь",
    "kuenstler": [
@@ -1939,20 +1381,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/d3edde556be4da2f95115a3618bf88c9/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/KRBK%20%D0%9F%D1%96%D0%B2%D0%B4%D0%B5%D0%BD%D1%8C"
-  },
-  {
-   "id": 1049806292,
-   "titel": "CREATE",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-08-30",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/405dc75b9684d0134b677d96ae0a0921/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20CREATE"
   },
   {
    "id": 1065211571,
@@ -2025,20 +1453,6 @@
    "spotify": "https://open.spotify.com/search/Yc%20Hentai"
   },
   {
-   "id": 1049809642,
-   "titel": "PEMBENI",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-08-27",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/6a2c51948da2958733abe79f402a6672/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20PEMBENI"
-  },
-  {
    "id": 1059209352,
    "titel": "NO WAY",
    "kuenstler": [
@@ -2067,6 +1481,20 @@
    "spotify": "https://open.spotify.com/search/Amo%20Red%20Bull%20Weiss"
   },
   {
+   "id": "a6803151420",
+   "titel": "1000 Nächte",
+   "kuenstler": [
+    "KAZU"
+   ],
+   "kuenstler_ids": [
+    1455632431
+   ],
+   "datum": "2026-08-25",
+   "art": "Single",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/cc/ad/0dccada3-c3ac-a7b5-9d88-7d544c0faabf/196874711194.jpg/500x500bb.jpg",
+   "spotify": "https://open.spotify.com/search/KAZU%201000%20N%C3%A4chte"
+  },
+  {
    "id": 1059622862,
    "titel": "NASTY",
    "kuenstler": [
@@ -2079,34 +1507,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/3ef7267d4bef9b48017f6538b588a9f9/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/Ufo361%20NASTY"
-  },
-  {
-   "id": 1047517402,
-   "titel": "Summerful",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-08-22",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/180576360766a0a5df8c0f0a428286ac/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20Summerful"
-  },
-  {
-   "id": 1049809532,
-   "titel": "HEARTPOZER",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-08-22",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/86afd030dbc970b8eda913c208548b0e/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20HEARTPOZER"
   },
   {
    "id": 1058649512,
@@ -2221,20 +1621,6 @@
    "spotify": "https://open.spotify.com/search/SHABAB%20VENEDIG"
   },
   {
-   "id": 1049809462,
-   "titel": "EXPLORE",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-08-14",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/55d36998f7cec13d524b0cf58fe640b5/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20EXPLORE"
-  },
-  {
    "id": 1047960682,
    "titel": "4AM",
    "kuenstler": [
@@ -2247,34 +1633,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/7e1e00b0a36b1def60121d01b5b04b9a/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/Nemzzz%204AM"
-  },
-  {
-   "id": 1049809752,
-   "titel": "I KNOW ANGELS",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-08-11",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/b01a9225b158c8daa133ff24835388f2/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20I%20KNOW%20ANGELS"
-  },
-  {
-   "id": 1049806282,
-   "titel": "NIAMINI PT 2",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-08-08",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/c0ea940a4ba727a3caed86ce21a1fcf8/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20NIAMINI%20PT%202"
   },
   {
    "id": 1043093102,
@@ -2303,34 +1661,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/7da5bd26633dc4855f3c3e37eb950804/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/Ufo361%20ROOF%20VOLLER%20STARS"
-  },
-  {
-   "id": 1049809512,
-   "titel": "JUZI",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-08-06",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/b6d0545c4ad7f44f6cbf87bcb236b508/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20JUZI"
-  },
-  {
-   "id": 1049809632,
-   "titel": "UMRI",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-08-06",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/b0bb71e0c71ef07e00f2a22dfefa604d/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20UMRI"
   },
   {
    "id": 1045670802,
@@ -2419,20 +1749,6 @@
    "spotify": "https://open.spotify.com/search/benno%21%20ME%20VS%20ME%20FREESTYLE"
   },
   {
-   "id": 1041491422,
-   "titel": "Même Sang",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-07-31",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/1787453dd66ee2e74f9163fcb3c99efe/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20M%C3%AAme%20Sang"
-  },
-  {
    "id": 1029095312,
    "titel": "PRINCE OF THE SCENE",
    "kuenstler": [
@@ -2475,20 +1791,6 @@
    "spotify": "https://open.spotify.com/search/Akim4t4%20DROP%20LOW"
   },
   {
-   "id": 1029377042,
-   "titel": "KALIENTE",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-07-30",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/73eacdc877e4f686d9301c2863f68395/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20KALIENTE"
-  },
-  {
    "id": 1036631102,
    "titel": "BETTLAKEN",
    "kuenstler": [
@@ -2501,20 +1803,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/07bdfc53401567722bd5887f4c310ba0/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/ceevon%20BETTLAKEN"
-  },
-  {
-   "id": 1041871722,
-   "titel": "DIARY GIRL",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-07-26",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/6d700139072b467e51e1b79dc71a09fd/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20DIARY%20GIRL"
   },
   {
    "id": 1036002992,
@@ -2543,20 +1831,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/d7c27d960d45bfbad76564103076c349/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/SHABAB%20%C3%80%20la%20Carte%202"
-  },
-  {
-   "id": 1013030101,
-   "titel": "Kaerimichi",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-07-24",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/88c6e666a51f70e98ac06bd075701237/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20Kaerimichi"
   },
   {
    "id": 1034833772,
@@ -2871,20 +2145,6 @@
    "spotify": "https://open.spotify.com/search/Akim4t4%20WE%20WE%20WE"
   },
   {
-   "id": 1013324761,
-   "titel": "Sunshine Moonlight (feat. EDEN KAI)",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-07-07",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/062b30dcf54810c6c44c0c8e31ce01ea/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20Sunshine%20Moonlight%20%28feat.%20EDEN%20KAI%29"
-  },
-  {
    "id": 1019471791,
    "titel": "Dirty Diana",
    "kuenstler": [
@@ -2985,20 +2245,6 @@
    "spotify": "https://open.spotify.com/search/Amo%20Mala%20Fama"
   },
   {
-   "id": 1008776221,
-   "titel": "Spotlight",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-06-30",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/68492989cd5e53222569e96f22f87517/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20Spotlight"
-  },
-  {
    "id": 1013940201,
    "titel": "HOT GYAL SUMMER",
    "kuenstler": [
@@ -3083,17 +2329,17 @@
    "spotify": "https://open.spotify.com/search/Sosa%20La%20M%20LOVESICK"
   },
   {
-   "id": 1011348271,
+   "id": "a6782813015",
    "titel": "KEISHA",
    "kuenstler": [
     "Azu"
    ],
    "kuenstler_ids": [
-    4896254
+    1691511071
    ],
    "datum": "2026-06-26",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/0be421a17a5eda9076419bee7e8252ec/250x250-000000-80-0-0.jpg",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/83/3b/20833bc7-aea5-1f0d-4e90-9bc0c758d721/cover_4062851318112.jpg/500x500bb.jpg",
    "spotify": "https://open.spotify.com/search/Azu%20KEISHA"
   },
   {
@@ -3167,20 +2413,6 @@
    "spotify": "https://open.spotify.com/search/Amo%20Platz%20da"
   },
   {
-   "id": 1003454831,
-   "titel": "YUDO",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-06-22",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/c8af99ee13e5569da2b3d5200ec07149/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20YUDO"
-  },
-  {
    "id": 1007044461,
    "titel": "BLN",
    "kuenstler": [
@@ -3223,20 +2455,6 @@
    "spotify": "https://open.spotify.com/search/Soufi%20Cano"
   },
   {
-   "id": 1011891311,
-   "titel": "ALÓ",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-06-18",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/682be6dbd5cdacb785d1aec18a54f527/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20AL%C3%93"
-  },
-  {
    "id": 1006169381,
    "titel": "MIROSLAV",
    "kuenstler": [
@@ -3265,20 +2483,6 @@
    "spotify": "https://open.spotify.com/search/Aymen%20Rhythm"
   },
   {
-   "id": 1004399501,
-   "titel": "MAUA",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-06-17",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/a4558ce49a62f4b4e865e6f50b2fce77/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20MAUA"
-  },
-  {
    "id": 1003300851,
    "titel": "ARDA SAATÇI",
    "kuenstler": [
@@ -3293,17 +2497,17 @@
    "spotify": "https://open.spotify.com/search/reezy%20ARDA%20SAAT%C3%87I"
   },
   {
-   "id": 1003048311,
+   "id": "a6776359860",
    "titel": "Plan B",
    "kuenstler": [
     "Mokka"
    ],
    "kuenstler_ids": [
-    148993
+    1892403746
    ],
    "datum": "2026-06-14",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/6433c9e1e1f3731846897521ce2ffd52/250x250-000000-80-0-0.jpg",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/88/30/1188301c-4d9c-8ec1-da2d-9de16cf3d4f1/196874436691.jpg/500x500bb.jpg",
    "spotify": "https://open.spotify.com/search/Mokka%20Plan%20B"
   },
   {
@@ -3349,74 +2553,18 @@
    "spotify": "https://open.spotify.com/search/Akim4t4%20RUN%20RUN"
   },
   {
-   "id": 1001573531,
-   "titel": "WINDA",
+   "id": "a6773863139",
+   "titel": "XIR",
    "kuenstler": [
-    "Azu"
+    "KAZU"
    ],
    "kuenstler_ids": [
-    4896254
+    1455632431
    ],
    "datum": "2026-06-11",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/59ca2d0407af2da04d595959bcd657e3/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20WINDA"
-  },
-  {
-   "id": 999264091,
-   "titel": "SOKO",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-06-09",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/e1a9f5caf1e6d1ebd911375cb4b61be6/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20SOKO"
-  },
-  {
-   "id": 1000647701,
-   "titel": "MO2",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-06-08",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/60e891495f41ad13f8cb8966b784a20a/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20MO2"
-  },
-  {
-   "id": 999263881,
-   "titel": "HUKU",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-06-08",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/5d2801dcf6d5edaeba19ba688cb65bc5/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20HUKU"
-  },
-  {
-   "id": 1003468761,
-   "titel": "UKUTA",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-06-08",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/a1bf27ea67d94b26ab8eac36ef4bc1f1/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20UKUTA"
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/1d/7a/761d7ac2-4a3b-6789-a740-e5eda964f8c9/196874422939.jpg/500x500bb.jpg",
+   "spotify": "https://open.spotify.com/search/KAZU%20XIR"
   },
   {
    "id": 997235571,
@@ -3431,20 +2579,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/008840257428b2d8a0c7d19a6dec8b26/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/youknowmvp%20ludacris"
-  },
-  {
-   "id": 999259051,
-   "titel": "INTROVERT",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-06-06",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/3590e07125eb378c43a6022c8024719b/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20INTROVERT"
   },
   {
    "id": 996267761,
@@ -3531,17 +2665,17 @@
    "spotify": "https://open.spotify.com/search/benno%21%20SOMMER%20218"
   },
   {
-   "id": 986444771,
+   "id": "a6771010483",
    "titel": "BLOCKBABY",
    "kuenstler": [
     "Azu"
    ],
    "kuenstler_ids": [
-    4896254
+    1691511071
    ],
    "datum": "2026-06-05",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/c2361fbe3d7d11e9872a8bc0d53666c1/250x250-000000-80-0-0.jpg",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/e4/f5/dce4f570-0f15-afa0-3b32-d91cddd0e443/cover_4062851302326.jpg/500x500bb.jpg",
    "spotify": "https://open.spotify.com/search/Azu%20BLOCKBABY"
   },
   {
@@ -3573,20 +2707,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/9b0cd490465a918b56b9753d73c4cc50/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/Akim4t4%20TIO"
-  },
-  {
-   "id": 999247601,
-   "titel": "SAMSON'S NEPHEW",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-06-02",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/5cb350f05d66f198040809995d80aa01/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20SAMSON%27S%20NEPHEW"
   },
   {
    "id": 995703681,
@@ -3631,20 +2751,6 @@
    "spotify": "https://open.spotify.com/search/LACAZETTE%20ALC"
   },
   {
-   "id": 999245491,
-   "titel": "GREATER & BETTER",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-06-01",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/f34ab9d8dd6965436b7fd7b10d4b0479/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20GREATER%20%26%20BETTER"
-  },
-  {
    "id": 991232071,
    "titel": "Testarossa",
    "kuenstler": [
@@ -3659,32 +2765,32 @@
    "spotify": "https://open.spotify.com/search/Amo%20Testarossa"
   },
   {
-   "id": 991232221,
-   "titel": "VS Codex",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-05-29",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/5e34d1dd57f94438f9f63fff91cde9a7/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20VS%20Codex"
-  },
-  {
-   "id": 992368101,
+   "id": "a6773741960",
    "titel": "I See",
    "kuenstler": [
     "Azu"
    ],
    "kuenstler_ids": [
-    4896254
+    1691511071
    ],
    "datum": "2026-05-29",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/8472d7f97c879d3dfbe541044c91c48c/250x250-000000-80-0-0.jpg",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/b9/c0/06b9c028-982f-ce5f-0892-29c9dba81911/5063961548542_cover.jpg/500x500bb.jpg",
    "spotify": "https://open.spotify.com/search/Azu%20I%20See"
+  },
+  {
+   "id": "a6771062360",
+   "titel": "VS Codex",
+   "kuenstler": [
+    "Azu"
+   ],
+   "kuenstler_ids": [
+    1691511071
+   ],
+   "datum": "2026-05-29",
+   "art": "Single",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/6e/dd/f86edd94-4472-6af5-a5f8-77e9f1debee5/196874422588.jpg/500x500bb.jpg",
+   "spotify": "https://open.spotify.com/search/Azu%20VS%20Codex"
   },
   {
    "id": 991530951,
@@ -3743,34 +2849,6 @@
    "spotify": "https://open.spotify.com/search/Nemzzz%20LOCKED%20IN%20FREESTYLE"
   },
   {
-   "id": 991870121,
-   "titel": "CHICAGO",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-05-26",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/405cce2b1782bd590d1a28d030330600/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20CHICAGO"
-  },
-  {
-   "id": 991939441,
-   "titel": "Vision",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-05-26",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/3abfe9129549cae5c10fd1b39eca85b1/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20Vision"
-  },
-  {
    "id": 980350521,
    "titel": "ONLY ONE",
    "kuenstler": [
@@ -3787,20 +2865,6 @@
    "spotify": "https://open.spotify.com/search/Aymen%20ONLY%20ONE"
   },
   {
-   "id": 989565351,
-   "titel": "JOTO",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-05-22",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/9adc20abb27a2d137fccfdf16d1db5b7/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20JOTO"
-  },
-  {
    "id": 985489751,
    "titel": "ALLE MEINE BRÜDER TOT",
    "kuenstler": [
@@ -3813,76 +2877,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/b38bfee6fc3305cc195d44f748fa0d5a/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/Ufo361%20ALLE%20MEINE%20BR%C3%9CDER%20TOT"
-  },
-  {
-   "id": 989501251,
-   "titel": "WE DON'T GET ALONG",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-05-21",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/7c479500b4a102abb3226388704032fb/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20WE%20DON%27T%20GET%20ALONG"
-  },
-  {
-   "id": 989503091,
-   "titel": "PACHA",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-05-20",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/3b95defbf3d2b2e1ae2db15b270934fe/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20PACHA"
-  },
-  {
-   "id": 989500051,
-   "titel": "MASOMO",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-05-18",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/81ee8f18f8f8b2475ff6d1486d308a0d/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20MASOMO"
-  },
-  {
-   "id": 989499971,
-   "titel": "JE INGEKUAJE",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-05-17",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/ee4e6f82a325aed5b3ce4db04c55027a/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20JE%20INGEKUAJE"
-  },
-  {
-   "id": 989501241,
-   "titel": "IN MY HEAD AGAIN",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-05-16",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/7950ae40bcd16bc55483c9e2c9ad7da5/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20IN%20MY%20HEAD%20AGAIN"
   },
   {
    "id": 980925251,
@@ -3911,20 +2905,6 @@
    "art": "EP",
    "cover": "https://cdn-images.dzcdn.net/images/cover/951ed43a6d0cec94b4ea857b9c9b18e4/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/LACAZETTE%20LUCKY%20FRIDAY"
-  },
-  {
-   "id": 989497791,
-   "titel": "DIARY ENTRY",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-05-15",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/ae4c39b48876332fc122398ef845ab3c/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20DIARY%20ENTRY"
   },
   {
    "id": 982591111,
@@ -4011,34 +2991,6 @@
    "spotify": "https://open.spotify.com/search/LACAZETTE%20MVA"
   },
   {
-   "id": 984069751,
-   "titel": "WOTE",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-05-11",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/e6ac9b3f50073a601b440e135f297bbc/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20WOTE"
-  },
-  {
-   "id": 984069831,
-   "titel": "SIKU",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-05-11",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/00622b870f875d6be79b7985e05858a7/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20SIKU"
-  },
-  {
    "id": 982591081,
    "titel": "ALC",
    "kuenstler": [
@@ -4109,20 +3061,6 @@
    "spotify": "https://open.spotify.com/search/MiyaGi%20%D0%92%D0%B5%D1%81%D0%BD%D0%B0"
   },
   {
-   "id": 978346571,
-   "titel": "CE SOIR",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-05-08",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/03674821a5602797360b438bf00ac270/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20CE%20SOIR"
-  },
-  {
    "id": 975899071,
    "titel": "CASA CUBA",
    "kuenstler": [
@@ -4181,34 +3119,6 @@
    "spotify": "https://open.spotify.com/search/Bobby%20Vandamme%20Show"
   },
   {
-   "id": 968182721,
-   "titel": "Goteo",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-04-30",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/e1e935b1372cd4fa734f64ae2102ef5f/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20Goteo"
-  },
-  {
-   "id": 970996921,
-   "titel": "ILLUMINATI",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-04-26",
-   "art": "Album",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/82f9b7eebaa7cab929e0f30cb083dfb0/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20ILLUMINATI"
-  },
-  {
    "id": 966148791,
    "titel": "PET",
    "kuenstler": [
@@ -4249,20 +3159,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/e9a596cf57bc7dc9be1c8d84c74b60a0/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/benno%21%20HEARTBROKE%20EYES"
-  },
-  {
-   "id": 965067141,
-   "titel": "TOUR",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-04-20",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/fda85a0fdbb2cb3639a181bd2bf730d2/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20TOUR"
   },
   {
    "id": 962627601,
@@ -4307,6 +3203,20 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/c90bae3664f088e77f6e56ed7b2f748e/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/Cave%20LIDSCHATTEN"
+  },
+  {
+   "id": "a1890144875",
+   "titel": "NEXT",
+   "kuenstler": [
+    "Azu"
+   ],
+   "kuenstler_ids": [
+    1691511071
+   ],
+   "datum": "2026-04-17",
+   "art": "Single",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/0c/25/310c25b8-7f56-7678-5271-9960ff7f339b/cover_4062851275743.jpg/500x500bb.jpg",
+   "spotify": "https://open.spotify.com/search/Azu%20NEXT"
   },
   {
    "id": 958281281,
@@ -4395,20 +3305,6 @@
    "spotify": "https://open.spotify.com/search/SHABAB%20Tr%C3%A4nen"
   },
   {
-   "id": 939509101,
-   "titel": "Nightcall",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-04-10",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/86cedde6fc6092b44cf7b72f0c25fade/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20Nightcall"
-  },
-  {
    "id": 952890981,
    "titel": "yasuke",
    "kuenstler": [
@@ -4437,20 +3333,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/9e9b4b2d24ce1fdf4844796904bd6633/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/Aymen%20Twerk"
-  },
-  {
-   "id": 953199071,
-   "titel": "A QUI LA FAUTE ? (feat. 6ma)",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-04-03",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/a53c7a747f01722d75b3bcd13a415aa3/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20A%20QUI%20LA%20FAUTE%20%3F%20%28feat.%206ma%29"
   },
   {
    "id": 950349031,
@@ -4583,20 +3465,6 @@
    "spotify": "https://open.spotify.com/search/Akim4t4%20WEY"
   },
   {
-   "id": 937185981,
-   "titel": "FRESEO",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-03-26",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/6695e4c627ea9a5598a1359446cbc79f/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20FRESEO"
-  },
-  {
    "id": 943060991,
    "titel": "Paris",
    "kuenstler": [
@@ -4611,18 +3479,32 @@
    "spotify": "https://open.spotify.com/search/Soufi%20Paris"
   },
   {
-   "id": 943060951,
+   "id": "a1884347763",
    "titel": "Plattenbau",
    "kuenstler": [
     "Mokka"
    ],
    "kuenstler_ids": [
-    148993
+    1892403746
    ],
    "datum": "2026-03-22",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/1bd94859f2de046fb81972b1d3e736bd/250x250-000000-80-0-0.jpg",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/20/95/83209523-6dd8-914b-a9d0-32bbe8caf553/196874180730.jpg/500x500bb.jpg",
    "spotify": "https://open.spotify.com/search/Mokka%20Plattenbau"
+  },
+  {
+   "id": "a1884346401",
+   "titel": "Piemonte Calcio",
+   "kuenstler": [
+    "KAZU"
+   ],
+   "kuenstler_ids": [
+    1455632431
+   ],
+   "datum": "2026-03-22",
+   "art": "Single",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/ec/eb/4aeceb8e-71cb-cfe0-3df0-8f8a765d9fce/196874180648.jpg/500x500bb.jpg",
+   "spotify": "https://open.spotify.com/search/KAZU%20Piemonte%20Calcio"
   },
   {
    "id": 941382301,
@@ -4637,20 +3519,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/b22c1877148f95ee1e0105cc8e4e5feb/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/reezy%20FABRIZIO%20ROMANO"
-  },
-  {
-   "id": 943395071,
-   "titel": "MARCHAND DE SABLE (feat. 6ma)",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-03-20",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/620c470b974e68ac32bac297a9a778dd/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20MARCHAND%20DE%20SABLE%20%28feat.%206ma%29"
   },
   {
    "id": 936495131,
@@ -4695,20 +3563,6 @@
    "spotify": "https://open.spotify.com/search/Pepino%20freshfly"
   },
   {
-   "id": 935666391,
-   "titel": "GOGETA (feat. 6ma)",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-03-08",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/db7160337411f0c2b1126a868ca6afb6/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20GOGETA%20%28feat.%206ma%29"
-  },
-  {
    "id": 920873241,
    "titel": "CDY",
    "kuenstler": [
@@ -4749,20 +3603,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/ebf18b36a607cb2b9fd6812321d40202/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/benno%21%20LOST%20YOUR%20MIND"
-  },
-  {
-   "id": 915574161,
-   "titel": "HUMEDOXXX",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-02-25",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/4e5b692365d446cf54e0041b8d95c8de/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20HUMEDOXXX"
   },
   {
    "id": 920720161,
@@ -4877,18 +3717,32 @@
    "spotify": "https://open.spotify.com/search/Amo%20Steigenberger%20Suite"
   },
   {
-   "id": 1110475912,
+   "id": "a6817867125",
    "titel": "V.T.Z.R.",
    "kuenstler": [
     "Azu"
    ],
    "kuenstler_ids": [
-    4896254
+    1691511071
    ],
    "datum": "2026-02-13",
    "art": "Album",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/599984edf0373bda67eec5bc02636c4d/250x250-000000-80-0-0.jpg",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/f1/66/2df166f4-0dff-d931-b1f6-819b1bbe684e/cover_4062851359931.jpg/500x500bb.jpg",
    "spotify": "https://open.spotify.com/search/Azu%20V.T.Z.R."
+  },
+  {
+   "id": "a1875993153",
+   "titel": "Black BaLLermann",
+   "kuenstler": [
+    "KAZU"
+   ],
+   "kuenstler_ids": [
+    1455632431
+   ],
+   "datum": "2026-02-13",
+   "art": "Single",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/3b/00/833b0042-2ef4-bd27-b5d1-1a2645e07dec/8447536989171.jpg/500x500bb.jpg",
+   "spotify": "https://open.spotify.com/search/KAZU%20Black%20BaLLermann"
   },
   {
    "id": 916285371,
@@ -4963,17 +3817,17 @@
    "spotify": "https://open.spotify.com/search/SHABAB%20CG"
   },
   {
-   "id": 908381892,
+   "id": "a1873282990",
    "titel": "KEIN MERCY",
    "kuenstler": [
     "Azu"
    ],
    "kuenstler_ids": [
-    4896254
+    1691511071
    ],
    "datum": "2026-02-06",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/58ff4a7315cb5fd7e445be030046cfc9/250x250-000000-80-0-0.jpg",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/e5/eb/ffe5ebb9-9a60-825f-3eba-7df0583e6e98/cover_4062851250986.jpg/500x500bb.jpg",
    "spotify": "https://open.spotify.com/search/Azu%20KEIN%20MERCY"
   },
   {
@@ -5033,20 +3887,6 @@
    "spotify": "https://open.spotify.com/search/SHABAB%20GROSSKREUTZ"
   },
   {
-   "id": 901596392,
-   "titel": "2026",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-01-29",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/a11c1a3f4ac0975c2bf9cb3f002ce812/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%202026"
-  },
-  {
    "id": 903259702,
    "titel": "BEWARE",
    "kuenstler": [
@@ -5087,20 +3927,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/f60bc01dccd5f1eb9ae95240f8555153/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/benno%21%20LOVE%20U%20ANYWAY"
-  },
-  {
-   "id": 895642322,
-   "titel": "brech mich",
-   "kuenstler": [
-    "Azu"
-   ],
-   "kuenstler_ids": [
-    4896254
-   ],
-   "datum": "2026-01-23",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/7c827447adb245e0905e04ad68605228/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Azu%20brech%20mich"
   },
   {
    "id": 901866212,
@@ -5189,18 +4015,32 @@
    "spotify": "https://open.spotify.com/search/Cave%20DAMALS"
   },
   {
-   "id": 892680562,
+   "id": "a1867198929",
    "titel": "HAYAT BAYAT",
    "kuenstler": [
     "Azu"
    ],
    "kuenstler_ids": [
-    4896254
+    1691511071
    ],
    "datum": "2026-01-16",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/cdcb8bfb4a16c7fe03c598c3725743a7/250x250-000000-80-0-0.jpg",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/80/71/cc8071b3-a4a6-b608-ef0e-12762acde270/cover_4062851240871.jpg/500x500bb.jpg",
    "spotify": "https://open.spotify.com/search/Azu%20HAYAT%20BAYAT"
+  },
+  {
+   "id": "a1866579833",
+   "titel": "Tiefe Narben",
+   "kuenstler": [
+    "KAZU"
+   ],
+   "kuenstler_ids": [
+    1455632431
+   ],
+   "datum": "2026-01-16",
+   "art": "Single",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/2c/68/412c6867-ba25-82af-a6b9-e11730d19f16/8447536983698.jpg/500x500bb.jpg",
+   "spotify": "https://open.spotify.com/search/KAZU%20Tiefe%20Narben"
   },
   {
    "id": 895972852,
@@ -5243,20 +4083,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/ceb1df3176f8e08c304f658ea2ca2ab9/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/MiyaGi%20%26%20Endspiel%20%D0%9D%D0%B0%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D1%82"
-  },
-  {
-   "id": 893764042,
-   "titel": "tote Präsidenten",
-   "kuenstler": [
-    "Mokka"
-   ],
-   "kuenstler_ids": [
-    148993
-   ],
-   "datum": "2026-01-09",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/95c18d444e8cc634005cdefc18b9e7d1/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Mokka%20tote%20Pr%C3%A4sidenten"
   },
   {
    "id": 875258812,
@@ -6194,90 +5020,6 @@
    1156012501,
    1161377331
   ],
-  "148993": [
-   1415039,
-   9315458,
-   159398052,
-   211525852,
-   373455407,
-   399352597,
-   400935667,
-   421293547,
-   426005037,
-   428027777,
-   459107675,
-   463777095,
-   466306605,
-   471738695,
-   474133195,
-   479847465,
-   489395905,
-   489824245,
-   499919831,
-   522155702,
-   524550582,
-   532410932,
-   559453302,
-   574222761,
-   590079372,
-   590780122,
-   603643962,
-   618882721,
-   619832131,
-   619986191,
-   620010771,
-   632967241,
-   647495941,
-   704214881,
-   717910331,
-   717910341,
-   717910371,
-   717910431,
-   717910451,
-   717910461,
-   717910481,
-   717910491,
-   717910511,
-   718342541,
-   719205601,
-   719206601,
-   719218171,
-   741703381,
-   782230491,
-   793685271,
-   797846511,
-   829578211,
-   831733461,
-   835933742,
-   849455892,
-   870824622,
-   893764042,
-   901596392,
-   915574161,
-   935666391,
-   937185981,
-   939509101,
-   943060951,
-   943395071,
-   953199071,
-   965067141,
-   968182721,
-   978346571,
-   1000647701,
-   1003048311,
-   1011891311,
-   1013030101,
-   1029377042,
-   1049171232,
-   1105812442,
-   1108106732,
-   1111535642,
-   1122849722,
-   1128533251,
-   1151343451,
-   1151343791,
-   1161376791
-  ],
   "191954217": [
    382385337,
    403123467,
@@ -6621,249 +5363,6 @@
    1100478282,
    1154223211
   ],
-  "4896254": [
-   60359922,
-   62932442,
-   74192762,
-   78689612,
-   84343722,
-   86924952,
-   96889822,
-   102291792,
-   102706002,
-   120876672,
-   151739232,
-   151741702,
-   151741722,
-   151745212,
-   151745482,
-   151745512,
-   151764342,
-   151770792,
-   151786792,
-   151794812,
-   151814642,
-   151815672,
-   151819252,
-   151820472,
-   151822292,
-   151824102,
-   151825992,
-   151826632,
-   151826702,
-   151830162,
-   151841742,
-   151859542,
-   151859662,
-   151864752,
-   151868392,
-   151872082,
-   151875862,
-   151898312,
-   151900572,
-   151905142,
-   157147652,
-   157589972,
-   158370522,
-   170865412,
-   171760952,
-   173911272,
-   175346282,
-   184574772,
-   234659002,
-   234758732,
-   248659922,
-   335104717,
-   356881997,
-   383108237,
-   386742077,
-   389351307,
-   424544077,
-   439862297,
-   439862327,
-   440237047,
-   450502605,
-   465709405,
-   470965885,
-   476112525,
-   476112545,
-   479044255,
-   480769315,
-   482745935,
-   484092035,
-   484160335,
-   487956385,
-   493839861,
-   498177761,
-   498656981,
-   498768911,
-   503707051,
-   504166661,
-   505560491,
-   505859791,
-   511147111,
-   511202471,
-   512026221,
-   513878112,
-   516213852,
-   517027422,
-   517197052,
-   518852252,
-   522588562,
-   522883052,
-   524239262,
-   526396382,
-   528064062,
-   531089332,
-   533366472,
-   545355122,
-   553463922,
-   560387342,
-   572510221,
-   573326521,
-   580790541,
-   592766222,
-   608814722,
-   608815572,
-   609385042,
-   613430072,
-   616668301,
-   622622611,
-   643025021,
-   651946051,
-   665298371,
-   666507421,
-   668094981,
-   680416651,
-   683661711,
-   691310331,
-   691855561,
-   694446641,
-   696201791,
-   698465331,
-   703343771,
-   705865681,
-   708741121,
-   712676531,
-   713163541,
-   719618201,
-   725039221,
-   725041451,
-   732977191,
-   732986221,
-   734373101,
-   739039341,
-   760641131,
-   764974881,
-   767455261,
-   773490661,
-   774002101,
-   777582191,
-   779343001,
-   782283341,
-   791511091,
-   795855941,
-   812636031,
-   812984391,
-   814019181,
-   814238241,
-   817266871,
-   834199302,
-   838297902,
-   846385672,
-   863097252,
-   863097302,
-   863097472,
-   892680562,
-   895642322,
-   908381892,
-   970996921,
-   984069751,
-   984069831,
-   986444771,
-   989497791,
-   989499971,
-   989500051,
-   989501241,
-   989501251,
-   989503091,
-   989565351,
-   991232221,
-   991870121,
-   991939441,
-   992368101,
-   999245491,
-   999247601,
-   999259051,
-   999263881,
-   999264091,
-   999839871,
-   1000086821,
-   1000118251,
-   1000118351,
-   1000118391,
-   1000118471,
-   1001573531,
-   1003454831,
-   1003468761,
-   1004399501,
-   1008776221,
-   1011348271,
-   1013324761,
-   1041491422,
-   1041871722,
-   1047517402,
-   1049806282,
-   1049806292,
-   1049809462,
-   1049809482,
-   1049809512,
-   1049809532,
-   1049809632,
-   1049809642,
-   1049809662,
-   1049809752,
-   1071778452,
-   1071938402,
-   1077560722,
-   1077941722,
-   1107077292,
-   1107987092,
-   1110475912,
-   1111481352,
-   1111484702,
-   1111559552,
-   1111654952,
-   1111655212,
-   1134462011,
-   1135308701,
-   1135312471,
-   1135379641,
-   1135464311,
-   1135883361,
-   1140879701,
-   1141193731,
-   1156883391,
-   1158171181,
-   1158560871,
-   1161447531,
-   1164749542,
-   1164757072,
-   1164757112,
-   1164780402,
-   1164780412,
-   1164792862,
-   1164795952,
-   1164804762,
-   1164806702,
-   1164811552,
-   1164814972,
-   1164821392,
-   1164826182,
-   1167905592,
-   1172857912,
-   1176181101
-  ],
   "366486222": [
    893775622,
    943688821,
@@ -6886,6 +5385,86 @@
    1149072191,
    1149209571,
    1149209621
+  ],
+  "1691511071": [
+   "a1716325966",
+   "a1724191747",
+   "a1735528878",
+   "a1748517046",
+   "a1766143341",
+   "a1778295932",
+   "a1783791057",
+   "a1788334184",
+   "a1789325916",
+   "a1790222919",
+   "a1790817821",
+   "a1792656317",
+   "a1796224674",
+   "a1798952523",
+   "a1801210871",
+   "a1801211600",
+   "a1803162749",
+   "a1805134937",
+   "a1817620514",
+   "a1818601858",
+   "a1820983856",
+   "a1821192338",
+   "a1822546655",
+   "a1823237489",
+   "a1824417301",
+   "a1824709453",
+   "a1824709720",
+   "a1827907251",
+   "a1836358226",
+   "a1846294434",
+   "a1849344367",
+   "a1867198929",
+   "a1873282990",
+   "a1890144875",
+   "a6771010483",
+   "a6771062360",
+   "a6773741960",
+   "a6782813015",
+   "a6787150194",
+   "a6787150273",
+   "a6787150298",
+   "a6787151198",
+   "a6787151346",
+   "a6787152446",
+   "a6787152877",
+   "a6787152932",
+   "a6787153069",
+   "a6787153787",
+   "a6787153973",
+   "a6787154024",
+   "a6787154170",
+   "a6787154278",
+   "a6787179902",
+   "a6787186620",
+   "a6787186631",
+   "a6811684030",
+   "a6817867125"
+  ],
+  "1892403746": [
+   "a1884347763",
+   "a6776359860",
+   "a6811453651",
+   "a6834021021",
+   "a6834021437",
+   "a6839686467"
+  ],
+  "1455632431": [
+   "a1727640930",
+   "a1866579833",
+   "a1875993153",
+   "a1884346401",
+   "a6773863139",
+   "a6803151420",
+   "a6811453651",
+   "a6827712412",
+   "a6835224739",
+   "a6839684881",
+   "a6845637690"
   ]
  }
 }
