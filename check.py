@@ -1,11 +1,12 @@
-"""Prueft neue Releases der Kuenstler aus kuenstler.json und schickt Push ueber ntfy."""
-import json, os, re, sys, time, urllib.parse, urllib.request
+"""Prueft neue Releases der Kuenstler aus kuenstler.json und schickt Nachrichten ueber einen Telegram-Bot."""
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 API = os.environ.get("DEEZER_API", "https://api.deezer.com")
-NTFY = os.environ.get("NTFY_URL", "https://ntfy.sh")
-TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
+TG = os.environ.get("TELEGRAM_API", "https://api.telegram.org")
+TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
+CHAT = os.environ.get("TELEGRAM_CHAT", "").strip()
 ISSUE = os.environ.get("ISSUE_TITLE", "").strip()
 JETZT = datetime.now(ZoneInfo("Europe/Berlin"))
 HEUTE = JETZT.date()
@@ -67,17 +68,39 @@ def tag(a):
         return None
 
 
-def push(r):
-    if not TOPIC:
-        return
-    text = f"{r['titel']} ({r['art']})"
-    daten = {"topic": TOPIC, "title": f"Neu von {' & '.join(r['kuenstler'])}",
-             "message": text, "tags": ["musical_note"], "click": r["spotify"]}
-    if r["cover"]:
-        daten["attach"] = r["cover"]
-    req = urllib.request.Request(NTFY, json.dumps(daten).encode(),
+def telegram(methode, daten):
+    req = urllib.request.Request(f"{TG}/bot{TOKEN}/{methode}", json.dumps(daten).encode(),
                                  {"Content-Type": "application/json"})
-    urllib.request.urlopen(req, timeout=25).read()
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return json.load(r)["result"]
+
+
+def push(r):
+    if not (TOKEN and CHAT):
+        return
+    text = f"Neu von {' & '.join(r['kuenstler'])}\n{r['titel']} ({r['art']})"
+    knopf = {"inline_keyboard": [[{"text": "In Spotify öffnen", "url": r["spotify"]}]]}
+    if r["cover"]:
+        try:
+            telegram("sendPhoto", {"chat_id": CHAT, "photo": r["cover"],
+                                   "caption": text[:1000], "reply_markup": knopf})
+            return
+        except urllib.error.HTTPError:
+            pass        # Cover nicht ladbar, dann eben nur Text
+    telegram("sendMessage", {"chat_id": CHAT, "text": text[:4000], "reply_markup": knopf})
+
+
+def koppeln():
+    """Antwortet jedem, der dem Bot geschrieben hat, mit seiner eigenen Chat-Nummer."""
+    chats = {u["message"]["chat"]["id"] for u in telegram("getUpdates", {})
+             if u.get("message", {}).get("chat", {}).get("type") == "private"}
+    for c in chats:
+        telegram("sendMessage", {"chat_id": c, "text": str(c)})
+        telegram("sendMessage", {"chat_id": c, "text":
+                 "Das ist deine Chat-Nummer. Trag sie bei GitHub als Secret TELEGRAM_CHAT ein."})
+    print(f"Kopplung: {len(chats)} Chat(s) beantwortet")
+    if not chats:
+        sys.exit("Noch keine Nachricht an den Bot gefunden")
 
 
 def issue_anwenden(liste):
@@ -163,8 +186,10 @@ def main():
         "releases": sorted(gefunden.values(), key=lambda r: r["datum"], reverse=True),
         "bekannt": bekannt})
     if os.environ.get("TEST_PUSH") == "true":
-        if not TOPIC:
-            sys.exit("NTFY_TOPIC fehlt unter Settings > Secrets and variables > Actions")
+        if not TOKEN:
+            sys.exit("TELEGRAM_TOKEN fehlt unter Settings > Secrets and variables > Actions")
+        if not CHAT:
+            return koppeln()
         push({"titel": "Test, alles klappt", "art": "Probe", "kuenstler": ["Neu da"],
               "cover": "", "spotify": "https://open.spotify.com"})
     if liste and len(fehler) == len(liste) or push_fehler:
