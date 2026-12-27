@@ -1,0 +1,2 @@
+on: {push: {branches: [claude-suche]}}
+jobs: {s: {runs-on: ubuntu-latest, steps: [{uses: actions/checkout@v4}, {run: python3 suche_tmp.py}]}}
