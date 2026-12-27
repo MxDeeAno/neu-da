@@ -237,7 +237,12 @@ def befehl(text, liste, zeiten):
 def befehle():
     if not (TOKEN and CHAT):
         return False
-    updates = telegram("getUpdates", {"allowed_updates": ["message"]})
+    try:
+        updates = telegram("getUpdates", {"allowed_updates": ["message"]})
+    except urllib.error.HTTPError as e:
+        if e.code == 409:       # Cloudflare beantwortet die Befehle, siehe cloudflare/worker.js
+            return False
+        raise
     liste, zeiten = lade("kuenstler.json", []), lade("zeiten.json", ZEITEN)
     suchen = False
     for u in updates:

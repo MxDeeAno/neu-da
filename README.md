@@ -6,3 +6,5 @@ Meldet neue Releases deiner Künstler. Prüft zu den Uhrzeiten aus `zeiten.json`
 3. Actions > Neue Songs suchen > Run workflow
 
 Im Telegram-Chat zeigt `/help` alle Befehle. Der Bot liest Nachrichten meist innerhalb einer Stunde.
+
+`cloudflare/worker.js` läuft bei Cloudflare (Cron: jede Minute) und beantwortet Befehle sofort. Fällt es aus, prüft GitHub trotzdem weiter.
