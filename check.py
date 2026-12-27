@@ -109,6 +109,158 @@ def koppeln():
         sys.exit("Noch keine Nachricht an den Bot gefunden")
 
 
+BESITZER, _, REPO = os.environ.get("GITHUB_REPOSITORY", "").partition("/")
+SEITE = f"https://{BESITZER.lower()}.github.io/{REPO}/" if REPO else ""
+BEFEHLE = [
+    ("seite", "Deine Seite öffnen"),
+    ("songs", "Die neuesten Songs anzeigen"),
+    ("liste", "Deine Künstler und Uhrzeiten anzeigen"),
+    ("neu", "Künstler hinzufügen, z. B. /neu Pashanim"),
+    ("weg", "Künstler entfernen, z. B. /weg Pashanim"),
+    ("zeit", "Uhrzeit hinzufügen, z. B. /zeit 14:30"),
+    ("zeitweg", "Uhrzeit entfernen, z. B. /zeitweg 14:30"),
+    ("pruefen", "Jetzt sofort nach neuen Songs suchen"),
+    ("help", "Alle Befehle anzeigen"),
+]
+
+
+def einrichten():
+    """Befehlsliste und Menue-Knopf in Telegram. Beides klappt dort sofort, ohne Wartezeit."""
+    telegram("setMyCommands", {"commands": [{"command": b, "description": t} for b, t in BEFEHLE]})
+    if SEITE and CHAT:
+        telegram("setChatMenuButton", {"chat_id": int(CHAT), "menu_button": {
+            "type": "web_app", "text": "Seite", "web_app": {"url": SEITE}}})
+
+
+def zahl(n):
+    return f"{n:,}".replace(",", ".")
+
+
+def sage(text, **mehr):
+    telegram("sendMessage", {"chat_id": CHAT, "text": text[:4000],
+                             "link_preview_options": {"is_disabled": True}, **mehr})
+
+
+def kuenstler_neu(arg, liste):
+    m = re.search(r"deezer\.com/(?:\w+/)?artist/(\d{1,15})", arg) or re.fullmatch(r"id:(\d{1,15})", arg)
+    andere = []
+    if m:
+        try:
+            a = hole(f"{API}/artist/{m[1]}")
+        except RuntimeError:
+            return sage("Diesen Künstler gibt es bei Deezer nicht.")
+    else:
+        treffer = hole(f"{API}/search/artist?limit=25&q={urllib.parse.quote(arg)}")["data"]
+        genau = sorted((t for t in treffer if t["name"].casefold() == arg.casefold()),
+                       key=lambda t: -t.get("nb_fan", 0))
+        if not genau:
+            if not treffer:
+                return sage(f"Zu „{arg}“ habe ich niemanden gefunden.")
+            return sage(f"„{arg}“ gibt es nicht genau so. Meinst du:\n\n" + "\n".join(
+                f"{t['name']} ({zahl(t.get('nb_fan', 0))} Fans)\n/neu_{t['id']}" for t in treffer[:5]))
+        a, andere = genau[0], genau[1:4]
+    if any(k.get("id") == a["id"] for k in liste):
+        return sage(f"{a['name']} ist schon auf deiner Liste.")
+    liste.append({"id": a["id"], "name": a["name"]})
+    text = f"{a['name']} ist jetzt dabei ({zahl(a.get('nb_fan', 0))} Fans).\nFalsch? /weg_{a['id']}"
+    if andere:
+        text += "\n\nAndere mit dem Namen:\n" + "\n".join(
+            f"{zahl(t.get('nb_fan', 0))} Fans: /neu_{t['id']}" for t in andere)
+    try:
+        telegram("sendPhoto", {"chat_id": CHAT, "photo": a["picture_medium"], "caption": text})
+    except (KeyError, urllib.error.HTTPError):
+        sage(text)
+
+
+def befehl(text, liste, zeiten):
+    """Fuehrt einen Befehl aus, gibt True zurueck, wenn danach gesucht werden soll."""
+    wort, _, arg = text.strip().partition(" ")
+    wort, arg = wort.casefold().split("@")[0], arg.strip()[:100]
+    if m := re.fullmatch(r"/(neu|weg)_(\d{1,15})", wort):
+        wort, arg = "/" + m[1], "id:" + m[2]
+    if wort == "/seite":
+        sage(f"Hier ist deine Seite:\n{SEITE}", reply_markup={"inline_keyboard": [
+            [{"text": "Seite öffnen", "url": SEITE}]]})
+    elif wort == "/songs":
+        r = lade("releases.json", {}).get("releases", [])[:10]
+        sage("Die neuesten Songs:\n\n" + "\n".join(
+            f"{date.fromisoformat(x['datum']):%d.%m.} {', '.join(x['kuenstler'])}: {x['titel']}" for x in r)
+            if r else "Noch keine Songs gefunden.")
+    elif wort == "/liste":
+        sage("Deine Künstler:\n" + "\n".join(f"{k['name']}  /weg_{k['id']}" for k in liste)
+             + "\n\nGeprüft wird um: " + ", ".join(zeiten))
+    elif wort == "/neu":
+        if not arg:
+            sage("Schreib den Namen dazu, zum Beispiel: /neu Pashanim")
+        else:
+            vorher = len(liste)
+            kuenstler_neu(arg, liste)
+            return len(liste) != vorher
+    elif wort == "/weg":
+        weg = [k for k in liste if f"id:{k['id']}" == arg or k["name"].casefold() == arg.casefold()]
+        if not weg:
+            sage("Den habe ich nicht auf deiner Liste. Mit /liste siehst du alle.")
+        else:
+            for k in weg:
+                liste.remove(k)
+            sage(f"{weg[0]['name']} ist entfernt.\nDoch behalten? /neu_{weg[0]['id']}")
+            return True
+    elif wort in ("/zeit", "/zeitweg"):
+        m = re.fullmatch(r"(\d{1,2})[:.](\d{2})(?: ?uhr)?", arg.casefold())
+        if not m or int(m[1]) > 23 or int(m[2]) > 59:
+            sage(f"Schreib die Uhrzeit so dazu: {wort} 14:30")
+            return False
+        z = f"{int(m[1]):02}:{m[2]}"
+        if wort == "/zeit" and z not in zeiten and len(zeiten) < 24:
+            zeiten.append(z)
+            zeiten.sort()
+        elif wort == "/zeitweg" and z not in zeiten:
+            sage(f"{z} ist nicht eingestellt. Geprüft wird um: {', '.join(zeiten)}")
+            return False
+        elif wort == "/zeitweg" and len(zeiten) == 1:
+            sage("Das ist deine letzte Uhrzeit. Füge erst eine andere hinzu, z. B. /zeit 14:30")
+            return False
+        elif wort == "/zeitweg":
+            zeiten.remove(z)
+        sage(f"Geprüft wird jetzt um: {', '.join(zeiten)}")
+        return True
+    elif wort == "/pruefen":
+        sage("Ich suche jetzt. Gibt es etwas Neues, bekommst du gleich eine Nachricht. Sonst bleibt es still.")
+        return True
+    else:
+        sage("Das kann ich:\n\n" + "\n".join(f"/{b}: {t}" for b, t in BEFEHLE)
+             + "\n\nIch lese deine Nachrichten nur ab und zu, die Antwort kann bis zu einer Stunde"
+               " dauern, selten länger. Der Knopf „Seite“ unten links geht sofort.")
+    return False
+
+
+def befehle():
+    if not (TOKEN and CHAT):
+        return False
+    updates = telegram("getUpdates", {"allowed_updates": ["message"]})
+    liste, zeiten = lade("kuenstler.json", []), lade("zeiten.json", ZEITEN)
+    suchen = False
+    for u in updates:
+        n = u.get("message", {})
+        # Nur der Besitzer darf etwas steuern
+        if str(n.get("chat", {}).get("id")) != CHAT or not n.get("text"):
+            continue
+        try:
+            suchen |= bool(befehl(n["text"], liste, zeiten))
+        except Exception as e:
+            print("Befehl fehlgeschlagen:", type(e).__name__, file=sys.stderr)
+            try:
+                sage("Das hat gerade nicht geklappt. Probier es bitte noch mal.")
+            except Exception:
+                pass
+    if suchen:
+        speichere("kuenstler.json", liste)
+        speichere("zeiten.json", zeiten)
+    if updates:     # erst jetzt als gelesen markieren
+        telegram("getUpdates", {"offset": updates[-1]["update_id"] + 1, "limit": 1})
+    return suchen
+
+
 def auftraege(liste, zeiten):
     """Wendet alle offenen Issues des Besitzers an, die aelteste zuerst."""
     for i in sorted(lade(os.environ.get("ISSUES_DATEI", ""), []), key=lambda x: x["number"]):
@@ -228,5 +380,9 @@ def main():
 
 if "--faellig" in sys.argv:
     print("ja" if faellig() else "nein")
+elif "--befehle" in sys.argv:
+    print("ja" if befehle() else "nein")
+elif "--einrichten" in sys.argv:
+    einrichten()
 else:
     main()

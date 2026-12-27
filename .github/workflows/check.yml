@@ -25,6 +25,8 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       ISSUES_DATEI: /tmp/issues.json
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,13 +36,12 @@ jobs:
         run: |
           gh issue list --repo "$GITHUB_REPOSITORY" --author "$GITHUB_REPOSITORY_OWNER" --state open --limit 100 --json number,title > "$ISSUES_DATEI"
           los=$(python3 check.py --faellig)
+          if [ "$(python3 check.py --befehle || echo nein)" = ja ]; then los=ja; fi
           if [ "$GITHUB_EVENT_NAME" != schedule ] || [ "$(cat "$ISSUES_DATEI")" != "[]" ]; then los=ja; fi
           echo "los=$los" | tee -a "$GITHUB_OUTPUT"
       - name: Releases pruefen
         if: steps.zeit.outputs.los == 'ja'
         env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
           TEST_PUSH: ${{ inputs.test_push }}
         run: python3 check.py
       - name: Speichern
@@ -56,5 +57,8 @@ jobs:
           for n in $(python3 -c 'import json,os;print(*[i["number"] for i in json.load(open(os.environ["ISSUES_DATEI"])) if i["title"].startswith(("+ ","- ","Uhrzeit "))])'); do
             gh issue close "$n" --repo "$GITHUB_REPOSITORY"
           done
+      - name: Telegram-Menue einrichten
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 check.py --einrichten
       - name: Fehler melden
         run: test ! -f /tmp/fehler
