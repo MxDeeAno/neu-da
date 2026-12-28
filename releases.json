@@ -1,7 +1,21 @@
 {
- "stand": "2026-12-28T18:00+01:00",
+ "stand": "2026-12-29T00:05+01:00",
  "fehler": [],
  "releases": [
+  {
+   "id": 1175862051,
+   "titel": "Betterdayz",
+   "kuenstler": [
+    "Pashanim"
+   ],
+   "kuenstler_ids": [
+    61343932
+   ],
+   "datum": "2026-12-28",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e19615ec30bcf099114273217b601a0c/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/Pashanim%20Betterdayz"
+  },
   {
    "id": 1177576691,
    "titel": "вредно",
@@ -13,7 +27,7 @@
    ],
    "datum": "2026-12-25",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/70dd83abf148bf06870206a8d4bae663/250x250-000000-80-0-0.jpg",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0eaf6c56d7b89e58223271fdc9c3003/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/madk1d%20%D0%B2%D1%80%D0%B5%D0%B4%D0%BD%D0%BE"
   },
   {
@@ -4564,7 +4578,8 @@
    981437211,
    1023525861,
    1029209012,
-   1034833772
+   1034833772,
+   1175862051
   ],
   "14038541": [
    81849622,
