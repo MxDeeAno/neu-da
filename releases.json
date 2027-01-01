@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T18:00+01:00",
+ "stand": "2027-01-02T00:05+01:00",
  "fehler": [],
  "releases": [
   {
@@ -4189,20 +4189,6 @@
    "art": "Single",
    "cover": "https://cdn-images.dzcdn.net/images/cover/1b5038123893dd873eb6d1cd3ff400e8/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/Aymen%20Ta3al%20sucken"
-  },
-  {
-   "id": 885070902,
-   "titel": "LUNGE DRÜCKT",
-   "kuenstler": [
-    "Akim4t4"
-   ],
-   "kuenstler_ids": [
-    243985492
-   ],
-   "datum": "2026-01-01",
-   "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/805865a5b5226eed8876dde05f5e01a7/250x250-000000-80-0-0.jpg",
-   "spotify": "https://open.spotify.com/search/Akim4t4%20LUNGE%20DR%C3%9CCKT"
   },
   {
    "id": 854645552,
