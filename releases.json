@@ -1,7 +1,21 @@
 {
- "stand": "2027-01-01T00:05+01:00",
+ "stand": "2027-01-01T18:00+01:00",
  "fehler": [],
  "releases": [
+  {
+   "id": 1170449752,
+   "titel": "Рапира",
+   "kuenstler": [
+    "KRBK"
+   ],
+   "kuenstler_ids": [
+    14038541
+   ],
+   "datum": "2027-01-01",
+   "art": "Single",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6002d232e92dec53759ad904d9e832a1/250x250-000000-80-0-0.jpg",
+   "spotify": "https://open.spotify.com/search/KRBK%20%D0%A0%D0%B0%D0%BF%D0%B8%D1%80%D0%B0"
+  },
   {
    "id": 1177392441,
    "titel": "NRW ALLSTARS",
@@ -19,7 +33,7 @@
    ],
    "datum": "2026-12-31",
    "art": "Single",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/c21d245752c443db85b618763eedb93e/250x250-000000-80-0-0.jpg",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c5185cb5015cece8dc8aa0193f0dd0b0/250x250-000000-80-0-0.jpg",
    "spotify": "https://open.spotify.com/search/Idolinjo%20NRW%20ALLSTARS"
   },
   {
@@ -4678,7 +4692,8 @@
    1125085372,
    1133846051,
    1140203491,
-   1169996242
+   1169996242,
+   1170449752
   ],
   "61061642": [
    576690421,
